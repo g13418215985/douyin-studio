@@ -8,7 +8,7 @@ cd "$REPO_ROOT"
 git diff --quiet && git diff --cached --quiet || { log "有未提交的修改，请先 git commit"; exit 1; }
 
 if git remote get-url origin >/dev/null 2>&1; then
-  log "推送到 GitHub"; git push -q origin HEAD
+  log "推送到 GitHub"; git push -q -u origin HEAD || log "警告：推送 GitHub 失败（检查 Claude GitHub App 是否已安装到该仓库），继续保存到项目文件夹"
 else
   log "未配置 GitHub origin，跳过推送（仅保存到项目文件夹）"
 fi
