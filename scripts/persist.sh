@@ -25,6 +25,8 @@ conflicts=()
 while IFS= read -r f; do
   dst="$STUDIO_STORE/$f"
   if [ -f "$dst" ]; then
+    # 项目文件夹会给写入的二进制文件追加 C2PA 元数据，字节不同但内容相同：已存在的二进制文件不再比较
+    case "$f" in *.png|*.jpg|*.jpeg|*.webp|*.wav|*.mp3|*.mp4|*.otf) continue;; esac
     cmp -s "$f" "$dst" && continue
     if ! grep -qx "$(git hash-object "$dst")" "$KNOWN"; then conflicts+=("$f"); continue; fi
   fi
