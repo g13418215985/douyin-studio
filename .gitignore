@@ -1,0 +1,14 @@
+node_modules/
+out/
+.cache/
+# 大文件不进 Git：字体由 bootstrap 下载；素材/成片存放于云端项目文件夹或 Release
+public/fonts/*.otf
+public/audio/**/*.wav
+public/audio/**/*.mp3
+public/images/**
+public/video/**
+episodes/*/output/
+episodes/*/assets/
+*.mp4
+*.mov
+!public/**/.gitkeep

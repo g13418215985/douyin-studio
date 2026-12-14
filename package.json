@@ -1,0 +1,28 @@
+{
+  "name": "douyin-studio",
+  "private": true,
+  "version": "0.1.0",
+  "description": "抖音视频制作项目：云端优先的无配音商业纪录片 / AI 周报制作系统",
+  "type": "module",
+  "scripts": {
+    "bootstrap": "bash scripts/bootstrap.sh",
+    "doctor": "bash scripts/doctor.sh",
+    "studio": "remotion studio src/index.ts",
+    "render": "bash scripts/render.sh",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "@remotion/media-utils": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}
