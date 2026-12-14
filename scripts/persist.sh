@@ -29,7 +29,7 @@ while IFS= read -r f; do
     if ! grep -qx "$(git hash-object "$dst")" "$KNOWN"; then conflicts+=("$f"); continue; fi
   fi
   mkdir -p "$(dirname "$dst")"; cp "$f" "$dst"
-done < <(git ls-files)
+done < <(git -c core.quotePath=false ls-files)
 rm -f "$KNOWN" "$STUDIO_STORE/_repo/manifest.sha256"
 if [ ${#conflicts[@]} -gt 0 ]; then
   log "以下文件在项目文件夹中被其他线程修改过，未覆盖，请先合并到仓库："; printf '  %s\n' "${conflicts[@]}"
