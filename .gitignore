@@ -12,3 +12,8 @@ episodes/*/assets/
 *.mp4
 *.mov
 !public/**/.gitkeep
+
+# studio/ 子工程
+studio/node_modules/
+studio/out/
+studio/audio/build/

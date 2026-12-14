@@ -1,0 +1,1449 @@
+{
+ "id": "ep001-angel-yeast",
+ "series": "每天认识一家上市公司",
+ "company": "安琪酵母",
+ "ticker": "600298.SH",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 120,
+ "music": {
+  "bpm": 84,
+  "beatsPerBar": 4
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "start": 0,
+   "end": 8.5714,
+   "mood": "温暖·好奇"
+  },
+  {
+   "id": "micro",
+   "start": 8.5714,
+   "end": 25.7143,
+   "mood": "探索·俏皮"
+  },
+  {
+   "id": "history",
+   "start": 25.7143,
+   "end": 42.8571,
+   "mood": "怀旧"
+  },
+  {
+   "id": "scale",
+   "start": 42.8571,
+   "end": 62.8571,
+   "mood": "开阔·高潮"
+  },
+  {
+   "id": "model",
+   "start": 62.8571,
+   "end": 80,
+   "mood": "理解·节奏"
+  },
+  {
+   "id": "finance",
+   "start": 80,
+   "end": 100,
+   "mood": "冷静·转折"
+  },
+  {
+   "id": "ending",
+   "start": 100,
+   "end": 120,
+   "mood": "余韵"
+  }
+ ],
+ "subtitles": [
+  {
+   "t": 0.15,
+   "d": 1.9,
+   "text": "全球超过 {1/5} 的酵母",
+   "style": "hero",
+   "source": "安琪酵母2024年年度报告（公司口径：全球市场占比超20%）"
+  },
+  {
+   "t": 2.05,
+   "d": 2.35,
+   "text": "出自湖北宜昌的{同一家公司}",
+   "style": "rise"
+  },
+  {
+   "t": 4.6,
+   "d": 3.3,
+   "text": "它卖的，是一种{活着的东西}",
+   "style": "breath"
+  },
+  {
+   "t": 9.0,
+   "d": 3.0,
+   "text": "酵母，是一种{单细胞真菌}",
+   "style": "rise",
+   "tag": "酿酒酵母 Saccharomyces cerevisiae"
+  },
+  {
+   "t": 12.3,
+   "d": 2.1,
+   "text": "它吃掉面团里的{糖}",
+   "style": "rise"
+  },
+  {
+   "t": 14.6,
+   "d": 2.3,
+   "text": "吐出{二氧化碳}",
+   "style": "rise"
+  },
+  {
+   "t": 17.1,
+   "d": 2.9,
+   "text": "气泡撑开面筋，面就“{发}”了",
+   "style": "rise"
+  },
+  {
+   "t": 20.3,
+   "d": 2.5,
+   "text": "条件合适，它会不断“{出芽}”繁殖",
+   "style": "rise"
+  },
+  {
+   "t": 22.95,
+   "d": 2.95,
+   "text": "一个细胞很简单\n难的是，做成{生意}",
+   "style": "breath"
+  },
+  {
+   "t": 26.2,
+   "d": 2.9,
+   "text": "过去，家里发面靠“{老面}”",
+   "style": "ink"
+  },
+  {
+   "t": 29.3,
+   "d": 3.0,
+   "text": "留一块上次的面团\n酸了，还得兑{碱}",
+   "style": "ink"
+  },
+  {
+   "t": 32.8,
+   "d": 1.9,
+   "text": "湖北宜昌",
+   "style": "year",
+   "year": "1986"
+  },
+  {
+   "t": 34.8,
+   "d": 3.3,
+   "text": "一条年产{2000吨}的生产线开工",
+   "style": "ink",
+   "source": "安琪酵母公司介绍"
+  },
+  {
+   "t": 38.2,
+   "d": 2.3,
+   "text": "中国酵母，开始走向{工业化}",
+   "style": "ink",
+   "source": "安琪酵母公司介绍"
+  },
+  {
+   "t": 40.6,
+   "d": 2.1,
+   "text": "2000 年，在{上交所}上市",
+   "style": "ink",
+   "source": "安琪酵母2024年年报"
+  },
+  {
+   "t": 43.2,
+   "d": 2.3,
+   "text": "从一个细胞，到一包{酵母}",
+   "style": "rise"
+  },
+  {
+   "t": 45.7,
+   "d": 3.1,
+   "text": "如今，它有 {16} 座酵母工厂",
+   "style": "data",
+   "source": "安琪酵母2024年年度报告"
+  },
+  {
+   "t": 49.0,
+   "d": 2.4,
+   "text": "海外工厂：{埃及}、{俄罗斯}",
+   "style": "data",
+   "source": "安琪酵母公司介绍（埃及2013年投产，俄罗斯2017年建成）"
+  },
+  {
+   "t": 51.6,
+   "d": 3.5,
+   "text": "产品出口 {170} 多个国家和地区",
+   "style": "data",
+   "source": "安琪酵母2024年年度报告"
+  },
+  {
+   "t": 55.4,
+   "d": 3.6,
+   "text": "全球第{二}大酵母公司",
+   "style": "hero",
+   "source": "安琪酵母2024年年度报告（公司口径）"
+  },
+  {
+   "t": 59.3,
+   "d": 3.3,
+   "text": "在国内，市场占比约 {55%}",
+   "style": "data",
+   "source": "安琪酵母2024年年度报告（公司口径）"
+  },
+  {
+   "t": 63.4,
+   "d": 2.9,
+   "text": "原料，是制糖剩下的“{糖蜜}”",
+   "style": "rise",
+   "source": "安琪酵母2024年年度报告：主要原材料为糖蜜"
+  },
+  {
+   "t": 66.5,
+   "d": 3.0,
+   "text": "在发酵罐里，把酵母“{养}”大",
+   "style": "rise"
+  },
+  {
+   "t": 69.8,
+   "d": 2.6,
+   "text": "整颗卖：{发面、酿酒}",
+   "style": "rise"
+  },
+  {
+   "t": 72.6,
+   "d": 3.5,
+   "text": "拆开卖：酵母抽提物，提“{鲜}”",
+   "style": "rise"
+  },
+  {
+   "t": 76.5,
+   "d": 3.2,
+   "text": "同一个细胞\n做成了{很多门生意}",
+   "style": "breath",
+   "source": "安琪酵母2024年年度报告（主营产品与应用领域）"
+  },
+  {
+   "t": 80.5,
+   "d": 3.2,
+   "text": "2025 年，营收 {167.29 亿元}",
+   "style": "data",
+   "source": "安琪酵母2025年年度报告"
+  },
+  {
+   "t": 83.9,
+   "d": 3.6,
+   "text": "其中 {68.48 亿}来自海外，增长近两成",
+   "style": "data",
+   "source": "安琪酵母2025年年度报告；国金证券研报整理"
+  },
+  {
+   "t": 87.6,
+   "d": 2.8,
+   "text": "2026 年前三季度\n营收 {+15.45%}",
+   "style": "data",
+   "source": "安琪酵母2026年第三季度报告"
+  },
+  {
+   "t": 90.9,
+   "d": 3.0,
+   "text": "但第三季度，净利润同比 {-8.46%}",
+   "style": "alert",
+   "source": "安琪酵母2026年第三季度报告"
+  },
+  {
+   "t": 94.0,
+   "d": 3.4,
+   "text": "券商分析的原因：\n汇率、海运、原料与能源成本",
+   "style": "note",
+   "source": "光大证券研报观点（非公司表述）"
+  },
+  {
+   "t": 97.5,
+   "d": 2.45,
+   "text": "走得越远，要扛的{波动}越多",
+   "style": "breath",
+   "label": "观点"
+  },
+  {
+   "t": 100.7,
+   "d": 3.2,
+   "text": "40 年前，发面靠{经验}",
+   "style": "breath"
+  },
+  {
+   "t": 104.1,
+   "d": 3.5,
+   "text": "今天，靠一门把“活物”\n{标准化}的生意",
+   "style": "breath"
+  },
+  {
+   "t": 108.3,
+   "d": 2.7,
+   "text": "下次面团发起来的时候",
+   "style": "breath"
+  },
+  {
+   "t": 111.3,
+   "d": 3.4,
+   "text": "你看到的，是一个细胞\n走了 {40 年}的路",
+   "style": "breath"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "name": "kitchen_ambience",
+   "gain": -31,
+   "pan": 0,
+   "verb": 0.1,
+   "args": {
+    "dur": 8.6
+   }
+  },
+  {
+   "t": 0.05,
+   "name": "dough_breath",
+   "gain": -20,
+   "pan": 0,
+   "verb": 0.15,
+   "args": {
+    "dur": 2.6,
+    "seed": 7
+   }
+  },
+  {
+   "t": 2.65,
+   "name": "dough_breath",
+   "gain": -20,
+   "pan": 0,
+   "verb": 0.15,
+   "args": {
+    "dur": 2.6,
+    "seed": 8
+   }
+  },
+  {
+   "t": 5.25,
+   "name": "dough_breath",
+   "gain": -20,
+   "pan": 0,
+   "verb": 0.15,
+   "args": {
+    "dur": 2.6,
+    "seed": 9
+   }
+  },
+  {
+   "t": 1.2,
+   "name": "bubble_pop",
+   "gain": -24,
+   "pan": -0.3,
+   "verb": 0.3,
+   "args": {
+    "pitch": 820
+   }
+  },
+  {
+   "t": 3.1,
+   "name": "bubble_pop",
+   "gain": -24,
+   "pan": 0.2,
+   "verb": 0.3,
+   "args": {
+    "pitch": 950
+   }
+  },
+  {
+   "t": 4.4,
+   "name": "bubble_pop",
+   "gain": -24,
+   "pan": -0.1,
+   "verb": 0.3,
+   "args": {
+    "pitch": 700
+   }
+  },
+  {
+   "t": 5.9,
+   "name": "bubble_pop",
+   "gain": -24,
+   "pan": 0.35,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1050
+   }
+  },
+  {
+   "t": 6.6,
+   "name": "bubble_pop",
+   "gain": -24,
+   "pan": -0.25,
+   "verb": 0.3,
+   "args": {
+    "pitch": 760
+   }
+  },
+  {
+   "t": 6.9,
+   "name": "reverse_swell",
+   "gain": -15,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "dur": 1.6
+   }
+  },
+  {
+   "t": 8.57,
+   "name": "micro_ambience",
+   "gain": -28,
+   "pan": 0,
+   "verb": 0.2,
+   "args": {
+    "dur": 17.2
+   }
+  },
+  {
+   "t": 12.2,
+   "name": "glass_tick",
+   "gain": -27,
+   "pan": -0.4,
+   "verb": 0.5,
+   "args": {
+    "pitch": 2200
+   }
+  },
+  {
+   "t": 12.6,
+   "name": "glass_tick",
+   "gain": -27,
+   "pan": -0.2,
+   "verb": 0.5,
+   "args": {
+    "pitch": 2400
+   }
+  },
+  {
+   "t": 13.0,
+   "name": "glass_tick",
+   "gain": -27,
+   "pan": 0.0,
+   "verb": 0.5,
+   "args": {
+    "pitch": 2600
+   }
+  },
+  {
+   "t": 13.4,
+   "name": "glass_tick",
+   "gain": -27,
+   "pan": 0.20000000000000007,
+   "verb": 0.5,
+   "args": {
+    "pitch": 2800
+   }
+  },
+  {
+   "t": 14.6,
+   "name": "bubble_cluster",
+   "gain": -19,
+   "pan": 0.3,
+   "verb": 0.3,
+   "args": {
+    "dur": 1.6,
+    "count": 10,
+    "seed": 21
+   }
+  },
+  {
+   "t": 15.7,
+   "name": "bubble_cluster",
+   "gain": -21,
+   "pan": 0.4,
+   "verb": 0.3,
+   "args": {
+    "dur": 1.4,
+    "count": 8,
+    "seed": 22
+   }
+  },
+  {
+   "t": 17.1,
+   "name": "bubble_cluster",
+   "gain": -18,
+   "pan": 0,
+   "verb": 0.4,
+   "args": {
+    "dur": 1.8,
+    "count": 6,
+    "seed": 23,
+    "lo": 250,
+    "hi": 600
+   }
+  },
+  {
+   "t": 18.2,
+   "name": "bubble_cluster",
+   "gain": -20,
+   "pan": -0.3,
+   "verb": 0.4,
+   "args": {
+    "dur": 1.8,
+    "count": 6,
+    "seed": 24,
+    "lo": 250,
+    "hi": 650
+   }
+  },
+  {
+   "t": 20.4,
+   "name": "glass_tick",
+   "gain": -22,
+   "pan": 0.2,
+   "verb": 0.5,
+   "args": {
+    "pitch": 1800
+   }
+  },
+  {
+   "t": 22.7,
+   "name": "bubble_pop",
+   "gain": -16,
+   "pan": 0.25,
+   "verb": 0.3,
+   "args": {
+    "pitch": 520
+   }
+  },
+  {
+   "t": 23.0,
+   "name": "bubble_cluster",
+   "gain": -23,
+   "pan": 0,
+   "verb": 0.4,
+   "args": {
+    "dur": 2.2,
+    "count": 16,
+    "seed": 25,
+    "lo": 900,
+    "hi": 2000
+   }
+  },
+  {
+   "t": 25.2,
+   "name": "paper_slide",
+   "gain": -17,
+   "pan": 0,
+   "verb": 0.2,
+   "args": {
+    "dur": 0.7
+   }
+  },
+  {
+   "t": 25.71,
+   "name": "room_tone",
+   "gain": -33,
+   "pan": 0,
+   "verb": 0,
+   "args": {
+    "dur": 17.1
+   }
+  },
+  {
+   "t": 25.85,
+   "name": "pen_scratch",
+   "gain": -19,
+   "pan": -0.1,
+   "verb": 0.1,
+   "args": {
+    "dur": 1.4,
+    "seed": 31
+   }
+  },
+  {
+   "t": 27.0,
+   "name": "pen_scratch",
+   "gain": -21,
+   "pan": 0.1,
+   "verb": 0.1,
+   "args": {
+    "dur": 1.1,
+    "seed": 32
+   }
+  },
+  {
+   "t": 27.8,
+   "name": "paper_slide",
+   "gain": -21,
+   "pan": 0.3,
+   "verb": 0.1,
+   "args": {
+    "dur": 0.5,
+    "seed": 33
+   }
+  },
+  {
+   "t": 28.9,
+   "name": "pen_scratch",
+   "gain": -21,
+   "pan": 0.35,
+   "verb": 0.1,
+   "args": {
+    "dur": 0.9,
+    "seed": 34
+   }
+  },
+  {
+   "t": 29.65,
+   "name": "pen_scratch",
+   "gain": -21,
+   "pan": -0.35,
+   "verb": 0.1,
+   "args": {
+    "dur": 0.8,
+    "seed": 35
+   }
+  },
+  {
+   "t": 30.4,
+   "name": "wood_tick",
+   "gain": -20,
+   "pan": -0.2,
+   "verb": 0.2,
+   "args": {
+    "pitch": 2300,
+    "decay": 0.05
+   }
+  },
+  {
+   "t": 30.75,
+   "name": "steam_hiss",
+   "gain": -31,
+   "pan": -0.1,
+   "verb": 0.1,
+   "args": {
+    "dur": 0.8,
+    "seed": 36
+   }
+  },
+  {
+   "t": 32.45,
+   "name": "pen_scratch",
+   "gain": -19,
+   "pan": 0,
+   "verb": 0.1,
+   "args": {
+    "dur": 2.2,
+    "seed": 37
+   }
+  },
+  {
+   "t": 32.8,
+   "name": "stamp",
+   "gain": -9,
+   "pan": 0,
+   "verb": 0.35,
+   "args": {
+    "freq": 58
+   }
+  },
+  {
+   "t": 33.5,
+   "name": "wind_soft",
+   "gain": -26,
+   "pan": 0,
+   "verb": 0.2,
+   "args": {
+    "dur": 4.5
+   }
+  },
+  {
+   "t": 34.8,
+   "name": "pen_scratch",
+   "gain": -19,
+   "pan": 0.1,
+   "verb": 0.1,
+   "args": {
+    "dur": 1.7,
+    "seed": 38
+   }
+  },
+  {
+   "t": 38.42,
+   "name": "stamp",
+   "gain": -12,
+   "pan": 0.3,
+   "verb": 0.3,
+   "args": {
+    "freq": 95
+   }
+  },
+  {
+   "t": 40.3,
+   "name": "pen_scratch",
+   "gain": -21,
+   "pan": 0,
+   "verb": 0.1,
+   "args": {
+    "dur": 1.2,
+    "seed": 39
+   }
+  },
+  {
+   "t": 40.5,
+   "name": "wood_tick",
+   "gain": -22,
+   "pan": -0.6,
+   "verb": 0.2,
+   "args": {
+    "pitch": 1400
+   }
+  },
+  {
+   "t": 40.73,
+   "name": "wood_tick",
+   "gain": -22,
+   "pan": -0.25,
+   "verb": 0.2,
+   "args": {
+    "pitch": 1520
+   }
+  },
+  {
+   "t": 40.95,
+   "name": "wood_tick",
+   "gain": -22,
+   "pan": 0.09999999999999998,
+   "verb": 0.2,
+   "args": {
+    "pitch": 1640
+   }
+  },
+  {
+   "t": 41.17,
+   "name": "wood_tick",
+   "gain": -22,
+   "pan": 0.44999999999999984,
+   "verb": 0.2,
+   "args": {
+    "pitch": 1760
+   }
+  },
+  {
+   "t": 41.9,
+   "name": "reverse_swell",
+   "gain": -15,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "dur": 1.0
+   }
+  },
+  {
+   "t": 42.86,
+   "name": "micro_ambience",
+   "gain": -28,
+   "pan": 0,
+   "verb": 0.2,
+   "args": {
+    "dur": 1.6,
+    "seed": 41
+   }
+  },
+  {
+   "t": 43.2,
+   "name": "whoosh",
+   "gain": -16,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "dur": 1.0,
+    "lo": 1800,
+    "hi": 300,
+    "seed": 42
+   }
+  },
+  {
+   "t": 44.1,
+   "name": "whoosh",
+   "gain": -18,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "dur": 0.9,
+    "lo": 1500,
+    "hi": 250,
+    "seed": 43
+   }
+  },
+  {
+   "t": 44.9,
+   "name": "paper_slide",
+   "gain": -18,
+   "pan": 0.2,
+   "verb": 0.2,
+   "args": {
+    "dur": 0.5,
+    "seed": 44
+   }
+  },
+  {
+   "t": 45.6,
+   "name": "whoosh",
+   "gain": -18,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "dur": 1.0,
+    "lo": 900,
+    "hi": 200,
+    "seed": 45
+   }
+  },
+  {
+   "t": 46.46,
+   "name": "wood_tick",
+   "gain": -24,
+   "pan": 0.1,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1300
+   }
+  },
+  {
+   "t": 46.86,
+   "name": "wood_tick",
+   "gain": -24,
+   "pan": 0.05,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1360
+   }
+  },
+  {
+   "t": 47.06,
+   "name": "wood_tick",
+   "gain": -24,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1420
+   }
+  },
+  {
+   "t": 47.26,
+   "name": "wood_tick",
+   "gain": -24,
+   "pan": -0.4,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1480
+   }
+  },
+  {
+   "t": 47.41,
+   "name": "wood_tick",
+   "gain": -24,
+   "pan": -0.3,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1540
+   }
+  },
+  {
+   "t": 47.56,
+   "name": "wood_tick",
+   "gain": -24,
+   "pan": 0.3,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1600
+   }
+  },
+  {
+   "t": 47.71,
+   "name": "wood_tick",
+   "gain": -24,
+   "pan": 0.25,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1660
+   }
+  },
+  {
+   "t": 47.86,
+   "name": "wood_tick",
+   "gain": -24,
+   "pan": 0.35,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1720
+   }
+  },
+  {
+   "t": 48.01,
+   "name": "wood_tick",
+   "gain": -24,
+   "pan": 0.2,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1780
+   }
+  },
+  {
+   "t": 48.7,
+   "name": "whoosh",
+   "gain": -16,
+   "pan": 0,
+   "verb": 0.4,
+   "args": {
+    "dur": 2.2,
+    "lo": 200,
+    "hi": 900,
+    "seed": 46
+   }
+  },
+  {
+   "t": 49.36,
+   "name": "glass_tick",
+   "gain": -21,
+   "pan": -0.5,
+   "verb": 0.5,
+   "args": {
+    "pitch": 2600
+   }
+  },
+  {
+   "t": 49.66,
+   "name": "glass_tick",
+   "gain": -21,
+   "pan": -0.3,
+   "verb": 0.5,
+   "args": {
+    "pitch": 3000
+   }
+  },
+  {
+   "t": 51.43,
+   "name": "sub_boom",
+   "gain": -11,
+   "pan": 0,
+   "verb": 0.4,
+   "args": {}
+  },
+  {
+   "t": 51.7,
+   "name": "ship_horn",
+   "gain": -27,
+   "pan": 0.4,
+   "verb": 0.7,
+   "args": {
+    "dur": 2.6
+   }
+  },
+  {
+   "t": 55.66,
+   "name": "wood_tick",
+   "gain": -18,
+   "pan": -0.5,
+   "verb": 0.3,
+   "args": {
+    "pitch": 900
+   }
+  },
+  {
+   "t": 55.81,
+   "name": "wood_tick",
+   "gain": -18,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1050
+   }
+  },
+  {
+   "t": 55.96,
+   "name": "wood_tick",
+   "gain": -18,
+   "pan": 0.5,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1200
+   }
+  },
+  {
+   "t": 59.45,
+   "name": "glass_tick",
+   "gain": -22,
+   "pan": 0,
+   "verb": 0.5,
+   "args": {
+    "pitch": 2800
+   }
+  },
+  {
+   "t": 62.4,
+   "name": "whoosh",
+   "gain": -20,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "dur": 0.8,
+    "lo": 400,
+    "hi": 1500,
+    "seed": 47
+   }
+  },
+  {
+   "t": 62.86,
+   "name": "factory_hum",
+   "gain": -29,
+   "pan": 0,
+   "verb": 0.2,
+   "args": {
+    "dur": 6.9
+   }
+  },
+  {
+   "t": 63.2,
+   "name": "wind_soft",
+   "gain": -30,
+   "pan": -0.5,
+   "verb": 0.1,
+   "args": {
+    "dur": 2.2,
+    "seed": 51
+   }
+  },
+  {
+   "t": 65.46,
+   "name": "drip",
+   "gain": -11,
+   "pan": 0,
+   "verb": 0.35,
+   "args": {
+    "pitch": 380
+   }
+  },
+  {
+   "t": 66.6,
+   "name": "bubble_cluster",
+   "gain": -24,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "dur": 2.6,
+    "count": 14,
+    "seed": 52,
+    "lo": 350,
+    "hi": 900
+   }
+  },
+  {
+   "t": 69.75,
+   "name": "whoosh",
+   "gain": -18,
+   "pan": -0.3,
+   "verb": 0.3,
+   "args": {
+    "dur": 0.7,
+    "lo": 500,
+    "hi": 2200,
+    "seed": 53
+   }
+  },
+  {
+   "t": 72.6,
+   "name": "whoosh",
+   "gain": -18,
+   "pan": 0.3,
+   "verb": 0.3,
+   "args": {
+    "dur": 0.7,
+    "lo": 500,
+    "hi": 2200,
+    "seed": 54
+   }
+  },
+  {
+   "t": 72.86,
+   "name": "glass_tick",
+   "gain": -16,
+   "pan": 0.1,
+   "verb": 0.4,
+   "args": {
+    "pitch": 1600
+   }
+  },
+  {
+   "t": 73.0,
+   "name": "bubble_cluster",
+   "gain": -26,
+   "pan": 0.2,
+   "verb": 0.4,
+   "args": {
+    "dur": 1.2,
+    "count": 12,
+    "seed": 55,
+    "lo": 1500,
+    "hi": 3000
+   }
+  },
+  {
+   "t": 73.4,
+   "name": "steam_hiss",
+   "gain": -27,
+   "pan": 0.4,
+   "verb": 0.2,
+   "args": {
+    "dur": 1.6,
+    "seed": 56
+   }
+  },
+  {
+   "t": 76.46,
+   "name": "wood_tick",
+   "gain": -22,
+   "pan": -0.5,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1000
+   }
+  },
+  {
+   "t": 76.66,
+   "name": "wood_tick",
+   "gain": -22,
+   "pan": -0.3,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1110
+   }
+  },
+  {
+   "t": 76.86,
+   "name": "wood_tick",
+   "gain": -22,
+   "pan": -0.09999999999999998,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1220
+   }
+  },
+  {
+   "t": 77.06,
+   "name": "wood_tick",
+   "gain": -22,
+   "pan": 0.10000000000000009,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1330
+   }
+  },
+  {
+   "t": 77.26,
+   "name": "wood_tick",
+   "gain": -22,
+   "pan": 0.30000000000000004,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1440
+   }
+  },
+  {
+   "t": 77.46,
+   "name": "wood_tick",
+   "gain": -22,
+   "pan": 0.5,
+   "verb": 0.3,
+   "args": {
+    "pitch": 1550
+   }
+  },
+  {
+   "t": 79.5,
+   "name": "reverse_swell",
+   "gain": -18,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "dur": 0.9
+   }
+  },
+  {
+   "t": 80.3,
+   "name": "wood_tick",
+   "gain": -22,
+   "pan": -0.4,
+   "verb": 0.2,
+   "args": {
+    "pitch": 900
+   }
+  },
+  {
+   "t": 80.6,
+   "name": "wood_tick",
+   "gain": -21,
+   "pan": 0,
+   "verb": 0.2,
+   "args": {
+    "pitch": 1100
+   }
+  },
+  {
+   "t": 83.9,
+   "name": "paper_slide",
+   "gain": -22,
+   "pan": 0,
+   "verb": 0.2,
+   "args": {
+    "dur": 0.5,
+    "seed": 61
+   }
+  },
+  {
+   "t": 87.8,
+   "name": "wood_tick",
+   "gain": -21,
+   "pan": 0.4,
+   "verb": 0.2,
+   "args": {
+    "pitch": 1250
+   }
+  },
+  {
+   "t": 90.36,
+   "name": "tape_stop_hit",
+   "gain": -12,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {}
+  },
+  {
+   "t": 91.0,
+   "name": "sub_boom",
+   "gain": -19,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "dur": 1.8
+   }
+  },
+  {
+   "t": 94.1,
+   "name": "wood_tick",
+   "gain": -20,
+   "pan": -0.5,
+   "verb": 0.3,
+   "args": {
+    "pitch": 700
+   }
+  },
+  {
+   "t": 94.5,
+   "name": "wood_tick",
+   "gain": -20,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "pitch": 760
+   }
+  },
+  {
+   "t": 94.9,
+   "name": "wood_tick",
+   "gain": -20,
+   "pan": 0.5,
+   "verb": 0.3,
+   "args": {
+    "pitch": 820
+   }
+  },
+  {
+   "t": 94.5,
+   "name": "ship_horn",
+   "gain": -29,
+   "pan": 0.2,
+   "verb": 0.7,
+   "args": {
+    "dur": 2.2
+   }
+  },
+  {
+   "t": 97.2,
+   "name": "wind_soft",
+   "gain": -24,
+   "pan": 0,
+   "verb": 0.2,
+   "args": {
+    "dur": 3.0,
+    "seed": 62
+   }
+  },
+  {
+   "t": 100,
+   "name": "birds_dawn",
+   "gain": -27,
+   "pan": 0,
+   "verb": 0.2,
+   "args": {
+    "dur": 20
+   }
+  },
+  {
+   "t": 100,
+   "name": "room_tone",
+   "gain": -33,
+   "pan": 0,
+   "verb": 0,
+   "args": {
+    "dur": 20,
+    "seed": 71
+   }
+  },
+  {
+   "t": 100.8,
+   "name": "wood_tick",
+   "gain": -19,
+   "pan": 0.2,
+   "verb": 0.2,
+   "args": {
+    "pitch": 850,
+    "decay": 0.06
+   }
+  },
+  {
+   "t": 101.0,
+   "name": "steam_hiss",
+   "gain": -17,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "dur": 3.6,
+    "seed": 72
+   }
+  },
+  {
+   "t": 107.3,
+   "name": "whoosh",
+   "gain": -25,
+   "pan": 0,
+   "verb": 0.3,
+   "args": {
+    "dur": 1.2,
+    "lo": 300,
+    "hi": 900,
+    "seed": 73
+   }
+  },
+  {
+   "t": 108.2,
+   "name": "dough_breath",
+   "gain": -20,
+   "pan": 0,
+   "verb": 0.2,
+   "args": {
+    "dur": 2.6,
+    "seed": 74
+   }
+  },
+  {
+   "t": 110.8,
+   "name": "dough_breath",
+   "gain": -20,
+   "pan": 0,
+   "verb": 0.2,
+   "args": {
+    "dur": 2.6,
+    "seed": 75
+   }
+  },
+  {
+   "t": 113.4,
+   "name": "dough_breath",
+   "gain": -20,
+   "pan": 0,
+   "verb": 0.2,
+   "args": {
+    "dur": 2.6,
+    "seed": 76
+   }
+  }
+ ],
+ "musicStems": {
+  "keys": 1.5,
+  "strings": 0,
+  "brass_perc": -1,
+  "pad": 10
+ },
+ "musicAutomation": [
+  {
+   "t": 0,
+   "db": 4
+  },
+  {
+   "t": 8.3,
+   "db": 4
+  },
+  {
+   "t": 8.9,
+   "db": 1
+  },
+  {
+   "t": 25.5,
+   "db": 1
+  },
+  {
+   "t": 26.2,
+   "db": 3
+  },
+  {
+   "t": 42.5,
+   "db": 3
+  },
+  {
+   "t": 43.2,
+   "db": 0
+  },
+  {
+   "t": 79.6,
+   "db": 0
+  },
+  {
+   "t": 80.3,
+   "db": 3
+  },
+  {
+   "t": 90.25,
+   "db": 3
+  },
+  {
+   "t": 90.38,
+   "db": -70
+  },
+  {
+   "t": 91.38,
+   "db": -70
+  },
+  {
+   "t": 91.5,
+   "db": 0
+  },
+  {
+   "t": 99.6,
+   "db": 0
+  },
+  {
+   "t": 100.5,
+   "db": 4
+  },
+  {
+   "t": 120,
+   "db": 4
+  }
+ ],
+ "loudnessTarget": -15
+}

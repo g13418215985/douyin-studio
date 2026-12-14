@@ -16,6 +16,7 @@
 | 用户上传素材归档 | `scripts/ingest_uploads.sh`：手机上传图片/视频/音频 → 期素材目录 + 授权登记 |
 | 资料研究 | WebSearch/WebFetch；巨潮资讯、上交所、港交所披露易、SEC 可直接访问；深交所偶发超时 |
 | 素材站网络 | Mixkit、Freesound、Pixabay API、Pexels API 均已放行并可达 |
+| EP001 成熟工程 `studio/` | 已并入版本控制（原样保留，未重构）：8 种字幕风格、写实/显微/纸本/地球视觉组件、MIDI+FluidSynth 原创配乐、程序化音效、混音器、字幕时长 QA。bootstrap 自动安装其依赖；从备份恢复后封面渲染实测通过 |
 | FFmpeg 6.1 | libx264、aac、loudnorm、ebur128、blackdetect、freezedetect、ass 字幕 |
 
 ## 🟡 待优化

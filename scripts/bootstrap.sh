@@ -7,6 +7,10 @@ cd "$REPO_ROOT"
 need_apt=()
 command -v ffmpeg >/dev/null || need_apt+=(ffmpeg)
 command -v python3 >/dev/null || need_apt+=(python3)
+# studio/ 工程（EP001）的音频与字体依赖：FluidSynth 原创配乐渲染、GM 音色库（MIT）、系统 Noto CJK 字体
+command -v fluidsynth >/dev/null || need_apt+=(fluidsynth)
+[ -f /usr/share/sounds/sf2/FluidR3_GM.sf2 ] || need_apt+=(fluid-soundfont-gm)
+fc-list 2>/dev/null | grep -q "Noto Sans CJK" || need_apt+=(fonts-noto-cjk fonts-noto-cjk-extra)
 if [ ${#need_apt[@]} -gt 0 ]; then
   log "安装系统依赖: ${need_apt[*]}"
   if command -v sudo >/dev/null && [ "$(id -u)" != 0 ]; then SUDO=sudo; else SUDO=; fi
@@ -16,6 +20,11 @@ fi
 command -v node >/dev/null || { log "缺少 Node.js（需要 >=18），请在云端环境中安装"; exit 1; }
 log "安装 Node 依赖"
 if [ -f package-lock.json ]; then npm ci --no-audit --no-fund --loglevel=error; else npm install --no-audit --no-fund --loglevel=error; fi
+
+if [ -f studio/package.json ]; then
+  log "安装 studio/ 工程 Node 依赖"
+  (cd studio && if [ -f package-lock.json ]; then npm ci --no-audit --no-fund --loglevel=error; else npm install --no-audit --no-fund --loglevel=error; fi)
+fi
 
 log "安装 Python 依赖"
 python3 -m pip install -q --disable-pip-version-check -r requirements.txt 2>/dev/null \
