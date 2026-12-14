@@ -15,7 +15,7 @@ fi
 
 [ -d "$STUDIO_STORE" ] || { log "云端存储不可用：$STUDIO_STORE"; exit 1; }
 mkdir -p "$STUDIO_STORE/_repo"
-git bundle create "$STUDIO_STORE/_repo/douyin-studio.bundle.tmp" --all -q
+git bundle create -q "$STUDIO_STORE/_repo/douyin-studio.bundle.tmp" --all
 mv -f "$STUDIO_STORE/_repo/douyin-studio.bundle.tmp" "$STUDIO_STORE/_repo/douyin-studio.bundle"
 log "已保存 bundle：$STUDIO_STORE/_repo/douyin-studio.bundle"
 
