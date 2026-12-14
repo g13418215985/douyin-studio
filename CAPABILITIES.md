@@ -17,13 +17,13 @@
 | 资料研究 | WebSearch/WebFetch；巨潮资讯、上交所、港交所披露易、SEC 可直接访问；深交所偶发超时 |
 | 素材站网络 | Mixkit、Freesound、Pixabay API、Pexels API 均已放行并可达 |
 | EP001 成熟工程 `studio/` | 已并入版本控制（原样保留，未重构）：8 种字幕风格、写实/显微/纸本/地球视觉组件、MIDI+FluidSynth 原创配乐、程序化音效、混音器、字幕时长 QA。bootstrap 自动安装其依赖；从备份恢复后封面渲染实测通过 |
+| GitHub 私有仓库 | `g13418215985/douyin-studio`，已推送；`scripts/persist.sh` 自动推送 + 项目文件夹 bundle 备份 |
+| 专用云端环境 `douyin-studio` | 网络放行素材站/交易所；启动脚本自动运行 bootstrap（2026-12-14 创建，需在项目设置中选用；首次新会话启动未实测） |
 | FFmpeg 6.1 | libx264、aac、loudnorm、ebur128、blackdetect、freezedetect、ass 字幕 |
 
 ## 🟡 待优化
 | 能力 | 现状 | 下一步 |
 |---|---|---|
-| GitHub 私有仓库 | 本会话的 GitHub 权限不允许创建新仓库 | 用户在手机上创建空仓库 `douyin-studio`，我接入并推送 |
-| 云端环境启动脚本 | 尚未配置；新会话需手动运行 bootstrap | 仓库接入后，在环境里加启动脚本自动运行 bootstrap |
 | Pexels / Pixabay / Freesound API | 可达但缺 API Key（网站页面本身拒绝脚本访问，不绕过） | 用户免费注册后在云端环境添加密钥 |
 | 音频响度标准化 | ✅ 已实现：`scripts/audio/audiokit.py mix/normalize` 两遍 loudnorm → -14 LUFS / -1.5 dBTP，削波与完整性自动检测（2026-12-14 实测） | — |
 | 渲染性能 | 4 核 CPU 无 GPU；完整 150 秒成片未实测 | 首期实测并记录耗时 |

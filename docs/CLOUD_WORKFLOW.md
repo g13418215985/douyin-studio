@@ -3,14 +3,14 @@
 ## 三层存储
 | 层 | 位置 | 存什么 | 跨会话/跨设备 |
 |---|---|---|---|
-| 源代码与记忆 | GitHub 私有仓库 `douyin-studio`（待用户创建后接入） | 代码、规范、记忆、组件、素材索引、授权记录、经验 | 是 |
+| 源代码与记忆 | GitHub 私有仓库 `g13418215985/douyin-studio` | 代码、规范、记忆、组件、素材索引、授权记录、经验 | 是 |
 | 大文件与成片 | Claude 项目文件夹 `/mnt/project-files/douyin-studio/` | 成片 MP4、手机预览版、封面、QA 联系表、素材原件、字体缓存、仓库 bundle 备份 | 是（项目内所有线程可见；手机 Claude App 可预览/下载） |
 | 临时工作区 | 会话容器本地 `~/douyin-studio` | node_modules、渲染中间文件 | 否（容器重建即丢失，约 30 天清理） |
 
 > 为什么不直接在项目文件夹里开发：它是网络挂载盘，不支持符号链接，Git 与 node_modules 在上面不可靠；所以代码在容器本地开发，完成后用 `scripts/persist.sh` 提交到 GitHub 并同步到项目文件夹。
 
 ## 每次云端任务的标准流程
-1. **恢复仓库**：会话已挂载 GitHub 仓库时直接使用；否则 `git clone /mnt/project-files/douyin-studio/_repo/douyin-studio.bundle ~/douyin-studio`。
+1. **恢复仓库**：项目线程使用云端环境 `douyin-studio` 时，仓库自动克隆并由启动脚本运行 bootstrap；否则 `git clone /mnt/project-files/douyin-studio/_repo/douyin-studio.bundle ~/douyin-studio`。
 2. **安装依赖**：`bash scripts/bootstrap.sh`（字体优先从项目文件夹缓存复制）。
 3. **读记录**：README 列出的规范与历史。
 4. **制作**：每期代码在 `src/episodes/<期>/`，文字资料在 `episodes/<期>/`。
