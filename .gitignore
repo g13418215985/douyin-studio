@@ -17,3 +17,5 @@ episodes/*/assets/
 studio/node_modules/
 studio/out/
 studio/audio/build/
+__pycache__/
+*.pyc

@@ -6,7 +6,7 @@ import { FONT, SAFE } from "./theme";
 /** 胶片颗粒：6 张预生成灰度噪声循环（远比逐帧 feTurbulence 便宜） */
 export const Grain: React.FC<{ opacity?: number }> = ({ opacity = 0.07 }) => {
   const f = useCurrentFrame();
-  const i = Math.floor(f / 2) % 6;
+  const i = f % 6; // 每帧更新：隔帧更新会在静止画面上形成 15fps 的“卡顿感”
   return (
     <AbsoluteFill style={{ mixBlendMode: "overlay", opacity, pointerEvents: "none" }}>
       <Img src={staticFile(`grain_${i}.png`)} style={{ width: "100%", height: "100%", imageRendering: "pixelated" }} />

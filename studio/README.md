@@ -25,7 +25,11 @@ npm install
 python3 audio/episodes/ep001_music.py                 # 作曲 → audio/build/ep001/stem_*.wav
 npx remotion render EP001 out/silent.mp4 --codec=h264 --crf=18   # 4 核约 10 分钟/120 秒
 python3 audio/episodes/ep001_mix.py                   # 音效+音乐混音 → mix_final.wav（约 -15 LUFS，TP ≈ -2）
-ffmpeg -i out/silent.mp4 -i audio/build/ep001/mix_final.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest out/final.mp4
+# 交付编码（手机兼容，EP001 掉帧问题后定为标准）：标准范围 yuv420p、High@4.1、码率上限 10M、2 秒关键帧
+ffmpeg -i out/silent.mp4 -i audio/build/ep001/mix_final.wav -map 0:v -map 1:a \
+  -vf "scale=in_range=full:out_range=tv,format=yuv420p" -c:v libx264 -profile:v high -level 4.1 -preset slow -crf 19 \
+  -maxrate 10M -bufsize 20M -g 60 -keyint_min 30 -bf 2 -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
+  -r 30 -fps_mode cfr -c:a aac -b:a 192k -movflags +faststart -shortest out/final.mp4
 npx remotion still EP001-Cover out/cover.png
 python3 tools/qa_check.py out/final.mp4 src/episodes/ep001/cues.json out/qa
 ```

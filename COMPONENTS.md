@@ -12,6 +12,11 @@
 | SourceTag（画面内来源标注） | 真实性 | ✅ | 随字幕的 `source` 字段自动显示（`Subtitles.tsx`），y=1470 左对齐，26px |
 | AudioTimeline（BGM 段落、音效 cue、ducking、淡入淡出） | 声音 | ✅ | `studio/audio/lib/mixer.py`：读 cues.json 的 sfx / musicStems / musicAutomation，等功率声像、合成混响、总线压缩、纯增益响度对齐 + 4 倍过采样限幅（EP001：-15.3 LUFS，TP -1.9 dBFS） |
 | BeatSync（音乐节拍/段落 → 镜头切换时间） | 音画联动 | 🟡 | 方法已验证：作曲与镜头共用 BPM，场景边界 = 小节线（`cues.json` 的 scenes）；`core.ts` 有 `snapToBeat`。尚无自动对齐第三方曲目节拍的工具 |
+| 授权音频素材库（Mixkit 44 BGM + 57 SFX，索引/授权/历史） | 声音素材 | 🟡 | `audio/`（索引、授权 CSV、规范）+ 云端 `audio-library/`；授权已核实，**未人工试听**；见 audio/README.md |
+| AudioTimeline（`src/lib/audio`，sound_plan.json：BGM 段落/环境音/音效/避让/静默；master/layers 两模式） | 声音 | 🟡 | 用于**第三方授权素材**的流程；自检片真实渲染通过（master 成片 -14.0 LUFS / -1.5 dBTP），未用于作品。与 EP001 的 `studio/audio/lib/mixer.py`（程序化作曲 + cues.json）并存，互不影响 |
+| BeatSync for 第三方曲目（`src/lib/audio/BeatSync.ts`：snapToBeat / beatCuts / useBeatPulse + `audiokit.py analyze` 节拍估计） | 音画联动 | 🟡 | 补上“自动对齐第三方曲目节拍”；节拍为自动估计，需人工复核 |
+| audiokit.py（混音、裁剪、循环衔接、响度标准化、削波/完整性检测、节拍分析、自动音效时间轴、mux） | 声音工程 | 🟡 | `scripts/audio/`；tests/test_audio.py 9/9 通过 |
+| history.py（AUDIO_HISTORY.csv 记录 + 近 5 期 BGM 避重推荐） | 声音工程 | 🟡 | 已测试 |
 | DocuOpener（商业纪录片式开场，非 LOGO 展示） | 片头 | ⬜ | 须 3 秒内进入内容 |
 | CompanyIntro / 企业介绍 | A 栏目 | ⬜ | |
 | FinanceChart（营收/利润/增速动态图，带口径与来源） | 财务数据 | 🟡 | EP001 `S6Finance.tsx` 内实现（柱体生长、拆分、不同统计期用斜线柱+“去年同期”标线、下滑对比）；尚未抽成通用组件 |

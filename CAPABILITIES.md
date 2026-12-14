@@ -25,7 +25,7 @@
 | GitHub 私有仓库 | 本会话的 GitHub 权限不允许创建新仓库 | 用户在手机上创建空仓库 `douyin-studio`，我接入并推送 |
 | 云端环境启动脚本 | 尚未配置；新会话需手动运行 bootstrap | 仓库接入后，在环境里加启动脚本自动运行 bootstrap |
 | Pexels / Pixabay / Freesound API | 可达但缺 API Key（网站页面本身拒绝脚本访问，不绕过） | 用户免费注册后在云端环境添加密钥 |
-| 音频响度标准化 | 能测量，尚未自动标准化到 -14 LUFS | 声音系统中加入 loudnorm 两遍处理 |
+| 音频响度标准化 | ✅ 已实现：`scripts/audio/audiokit.py mix/normalize` 两遍 loudnorm → -14 LUFS / -1.5 dBTP，削波与完整性自动检测（2026-12-14 实测） | — |
 | 渲染性能 | 4 核 CPU 无 GPU；完整 150 秒成片未实测 | 首期实测并记录耗时 |
 | 抖音遮挡区数值 | 经验值 | 用户发一张抖音播放页截图即可校准 |
 | 手机真机观感 | 只能用缩略图模拟 | 用户在手机上查看预览版反馈 |
@@ -35,7 +35,7 @@
 |---|---|---|
 | ChatGPT 图像生成直连 | 云端无法调用用户的 ChatGPT | 提示词 → 用户手机生成 → 上传归档（已打通归档脚本） |
 | AI 视频生成 | 无 | 实拍/官方素材 + 分层视差 + 代码动画 |
-| 授权音乐/音效库 | 网络已通，库尚未建立 | 由音频库线程建设；只用核实过授权的 Mixkit / Pixabay / Freesound 素材 |
+| 授权音乐/音效库 | 🟡 已建立：Mixkit 44 BGM + 57 音效，授权已核实，未人工试听；Pixabay 需 API Key 且音乐可能无 API；Freesound 需 API Key | 见 audio/README.md、docs/AUDIO_BUILD_REPORT_2026-12-14.md |
 | 3D | @remotion/three 未测试 | 需要时验证 |
 | 平台数据自动获取 | 不可行 | 用户手动提供 |
 | TTS / AI 配音 | 按规定**禁止** | — |

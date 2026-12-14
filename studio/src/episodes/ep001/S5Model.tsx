@@ -217,18 +217,18 @@ export const S5Model: React.FC<{ L: number }> = ({ L }) => {
           </g>
           {/* 左：整颗卖 */}
           <g opacity={whole}>
-            <path d="M 480 620 Q 330 700 280 830" stroke="rgba(242,181,68,0.6)" strokeWidth={4} fill="none" strokeDasharray="10 10" strokeDashoffset={-L * 30} />
-            <g transform="translate(200 920)">{I.bun}</g>
-            <g transform="translate(330 930)">{I.bottle}</g>
-            <text x={265} y={1060} textAnchor="middle" fontFamily={FONT.serif} fontWeight={900} fontSize={46} fill="#f8eedc">整颗卖</text>
-            <text x={265} y={1110} textAnchor="middle" fontFamily={FONT.sans} fontSize={30} fill="#bda98a">面包酵母 · 酿酒酵母</text>
+            <path d="M 480 620 Q 380 700 340 830" stroke="rgba(242,181,68,0.6)" strokeWidth={4} fill="none" strokeDasharray="10 10" strokeDashoffset={-L * 30} />
+            <g transform="translate(270 920)">{I.bun}</g>
+            <g transform="translate(400 930)">{I.bottle}</g>
+            <text x={335} y={1060} textAnchor="middle" fontFamily={FONT.serif} fontWeight={900} fontSize={46} fill="#f8eedc">整颗卖</text>
+            <text x={335} y={1110} textAnchor="middle" fontFamily={FONT.sans} fontSize={30} fill="#bda98a">面包酵母 · 酿酒酵母</text>
           </g>
           {/* 右：拆开卖 */}
           <g opacity={split}>
-            <path d="M 600 620 Q 750 700 800 830" stroke="rgba(242,181,68,0.6)" strokeWidth={4} fill="none" strokeDasharray="10 10" strokeDashoffset={-L * 30} />
-            <g transform="translate(810 925) scale(1.3)">{I.soup}</g>
-            <text x={815} y={1060} textAnchor="middle" fontFamily={FONT.serif} fontWeight={900} fontSize={46} fill="#f8eedc">拆开卖</text>
-            <text x={815} y={1110} textAnchor="middle" fontFamily={FONT.sans} fontSize={30} fill="#bda98a">酵母抽提物 · 提鲜</text>
+            <path d="M 600 620 Q 700 700 740 830" stroke="rgba(242,181,68,0.6)" strokeWidth={4} fill="none" strokeDasharray="10 10" strokeDashoffset={-L * 30} />
+            <g transform="translate(745 925) scale(1.3)">{I.soup}</g>
+            <text x={745} y={1060} textAnchor="middle" fontFamily={FONT.serif} fontWeight={900} fontSize={46} fill="#f8eedc">拆开卖</text>
+            <text x={745} y={1110} textAnchor="middle" fontFamily={FONT.sans} fontSize={30} fill="#bda98a">酵母抽提物 · 提鲜</text>
           </g>
         </g>
 

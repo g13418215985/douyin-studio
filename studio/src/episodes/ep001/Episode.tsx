@@ -27,7 +27,9 @@ const paletteAt = (t: number): Palette => {
 const On: React.FC<{ t: number; a: number; b: number; children: React.ReactNode; fadeIn?: number }> = ({ t, a, b, children, fadeIn = 0 }) => {
   if (t < a || t >= b) return null;
   const o = fadeIn > 0 ? prog(t, a, a + fadeIn) : 1;
-  return <AbsoluteFill style={{ opacity: o }}>{children}</AbsoluteFill>;
+  // 全程缓慢推镜（约 3%/场景）：避免图表停留、片尾等“完全静止”的画面在手机上被感知为卡顿
+  const drift = 1 + 0.03 * prog(t, a, b);
+  return <AbsoluteFill style={{ opacity: o, transform: `scale(${drift})`, transformOrigin: "50% 42%" }}>{children}</AbsoluteFill>;
 };
 
 export const EP001: React.FC = () => {

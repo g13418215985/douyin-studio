@@ -21,6 +21,7 @@ const CITIES: GeoPoint[] = [
 const OVERSEAS: GeoPoint[] = [
   { name: "埃及", lon: 31.0, lat: 29.0, t: 6.5, label: true, overseas: true },
   { name: "俄罗斯", lon: 40.0, lat: 54.0, t: 6.8, label: true, overseas: true },
+  { name: "印尼（在建）", lon: 110.0, lat: -3.0, t: 7.2, label: true, overseas: true },
 ];
 
 const Granule: React.FC<{ x: number; y: number; l: number; a: number; s: number }> = ({ x, y, l, a, s }) => (
@@ -91,13 +92,14 @@ export const S4Scale: React.FC<{ L: number }> = ({ L }) => {
     if (L < 12.3) return tween(L, 8.4, 12.3, 560, 500, ease.linear);
     return tween(L, 12.3, 13.3, 500, 430, ease.inOut);
   })();
-  const lon = L < 5.8 ? 108 : L < 8.4 ? tween(L, 5.8, 8.2, 108, 72, ease.inOut) : 72 - (L - 8.4) * 4;
+  const lon = L < 5.8 ? 108 : L < 8.4 ? tween(L, 5.8, 8.2, 108, 82, ease.inOut) : 82 - (L - 8.4) * 2.5;
   const lat = L < 5.8 ? 32 : tween(L, 5.8, 8.2, 32, 28, ease.inOut);
   const gcy = 780;
   const globeO = mapIn * (1 - prog(L, 12.2, 12.9));
   const arcs: Arc[] = [
     { from: YICHANG, to: [31, 29], t: 6.4, dur: 1.4, w: 4 },
     { from: YICHANG, to: [40, 54], t: 6.7, dur: 1.4, w: 4 },
+    { from: YICHANG, to: [110, -3], t: 7.1, dur: 1.2, w: 3, color: "rgba(242,181,68,0.6)" },
     ...radiateArcs(YICHANG, 8.6, 34, 2.8),
   ];
   const pulse = prog(L, 8.57, 10.2);
@@ -143,7 +145,7 @@ export const S4Scale: React.FC<{ L: number }> = ({ L }) => {
             <text x={1000} y={262} textAnchor="end" fontFamily={FONT.sans} fontSize={24} fill="#7f8ea3"
               opacity={prog(L, 8.8, 9.4) * (1 - prog(L, 12.2, 12.5))}>线路为示意，不代表具体出口国</text>
             <text x={1000} y={262} textAnchor="end" fontFamily={FONT.sans} fontSize={24} fill="#7f8ea3"
-              opacity={prog(L, 3.6, 4.2) * (1 - prog(L, 8.4, 8.8))}>城市为工厂所在地 · 海外点位为国家级示意</text>
+              opacity={prog(L, 3.6, 4.2) * (1 - prog(L, 8.4, 8.8))}>图中为年报列出的部分工厂城市 · 海外为国家级示意</text>
           </g>
         )}
         {podIn > 0 && podOut > 0 && (

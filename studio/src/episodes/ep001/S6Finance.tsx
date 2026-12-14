@@ -120,13 +120,13 @@ export const S6Finance: React.FC<{ L: number }> = ({ L }) => {
         {/* ── 券商分析的原因 ── */}
         {causes > 0 && (
           <g opacity={causes}>
-            <Icon x={220} y={760} p={prog(L, 14.1, 14.6)} label="汇率">
+            <Icon x={250} y={760} p={prog(L, 14.1, 14.6)} label="汇率">
               <path d="M -45 -20 L 40 -20 M 25 -35 L 40 -20 L 25 -5 M 45 20 L -40 20 M -25 5 L -40 20 L -25 35" />
             </Icon>
             <Icon x={540} y={760} p={prog(L, 14.5, 15.0)} label="海运">
               <path d="M -55 10 L 55 10 L 40 40 L -40 40 Z M -30 10 L -30 -15 L 20 -15 L 20 10 M -20 -15 L -20 -35 L 5 -35 L 5 -15" />
             </Icon>
-            <Icon x={860} y={760} p={prog(L, 14.9, 15.4)} label="原料·能源">
+            <Icon x={820} y={760} p={prog(L, 14.9, 15.4)} label="原料·能源">
               <path d="M 0 -45 Q 35 0 30 20 Q 25 45 0 45 Q -25 45 -30 20 Q -35 0 0 -45 Z" />
             </Icon>
           </g>

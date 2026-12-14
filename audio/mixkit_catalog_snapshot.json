@@ -1,0 +1,2283 @@
+{
+ "music-102": {
+  "id": 102,
+  "kind": "music",
+  "title": "Stylz",
+  "author": "Ahjay Stelino",
+  "duration_s": 100,
+  "tags": [
+   "Corporate Music",
+   "Electronic",
+   "Atmospheric",
+   "Futuristic",
+   "Bass",
+   "Drums",
+   "Soft",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-stock-music/corporate-music/",
+   "/free-stock-music/electronic/",
+   "/free-stock-music/mood/atmospheric/",
+   "/free-stock-music/mood/futuristic/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/soft/",
+   "/free-stock-music/tag/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/102/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/corporate/"
+ },
+ "music-1047": {
+  "id": 1047,
+  "kind": "music",
+  "title": "To the Next Round",
+  "author": "Michael Ramir C.",
+  "duration_s": 126,
+  "tags": [
+   "Motivating",
+   "Lively",
+   "Bass",
+   "Drums",
+   "Motivational",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-stock-music/mood/motivating/",
+   "/free-stock-music/mood/lively/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/motivational/",
+   "/free-stock-music/tag/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/1047/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/rhythmic-underscore/"
+ },
+ "music-115": {
+  "id": 115,
+  "kind": "music",
+  "title": "Kraft Twerk",
+  "author": "Alejandro Magaña (A. M.)",
+  "duration_s": 130,
+  "tags": [
+   "Electronica",
+   "Electronic",
+   "Mechanical",
+   "Futuristic",
+   "Bass",
+   "Drums",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-stock-music/electronica/",
+   "/free-stock-music/electronic/",
+   "/free-stock-music/mood/mechanical/",
+   "/free-stock-music/mood/futuristic/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/115/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/industry/"
+ },
+ "music-1167": {
+  "id": 1167,
+  "kind": "music",
+  "title": "Close Up",
+  "author": "Michael Ramir C.",
+  "duration_s": 95,
+  "tags": [
+   "Corporate Music",
+   "Rhythmic Underscore",
+   "Positive",
+   "Futuristic",
+   "Bass",
+   "Drums",
+   "Technology",
+   "Industry"
+  ],
+  "tag_paths": [
+   "/free-stock-music/corporate-music/",
+   "/free-stock-music/rhythmic-underscore/",
+   "/free-stock-music/mood/positive/",
+   "/free-stock-music/mood/futuristic/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/technology/",
+   "/free-stock-music/tag/industry/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/1167/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/corporate/"
+ },
+ "music-1168": {
+  "id": 1168,
+  "kind": "music",
+  "title": "Coffee or Tea",
+  "author": "Michael Ramir C.",
+  "duration_s": 125,
+  "tags": [
+   "Electronica",
+   "Electronic",
+   "Positive",
+   "Bass",
+   "Drums",
+   "Technology",
+   "Industry"
+  ],
+  "tag_paths": [
+   "/free-stock-music/electronica/",
+   "/free-stock-music/electronic/",
+   "/free-stock-music/mood/positive/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/technology/",
+   "/free-stock-music/tag/industry/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/1168/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/futuristic/"
+ },
+ "music-1170": {
+  "id": 1170,
+  "kind": "music",
+  "title": "Crumpled Letters",
+  "author": "Michael Ramir C.",
+  "duration_s": 116,
+  "tags": [
+   "Chillout",
+   "Insistent",
+   "Futuristic",
+   "Bass",
+   "Drums",
+   "Industry",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-stock-music/chillout/",
+   "/free-stock-music/mood/insistent/",
+   "/free-stock-music/mood/futuristic/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/industry/",
+   "/free-stock-music/tag/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/1170/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/rhythmic-underscore/"
+ },
+ "music-1280": {
+  "id": 1280,
+  "kind": "music",
+  "title": "Razor Edge",
+  "author": "Michael Ramir C.",
+  "duration_s": 104,
+  "tags": [
+   "EDM",
+   "Propulsive",
+   "Restless",
+   "Bass",
+   "Drums",
+   "Industry",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-stock-music/edm/",
+   "/free-stock-music/mood/propulsive/",
+   "/free-stock-music/mood/restless/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/industry/",
+   "/free-stock-music/tag/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/1280/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/mechanical/"
+ },
+ "music-148": {
+  "id": 148,
+  "kind": "music",
+  "title": "Forest Mist Whispers",
+  "author": "Alejandro Magaña (A. M.)",
+  "duration_s": 151,
+  "tags": [
+   "Ambient",
+   "Hopeful",
+   "Atmospheric",
+   "Piano",
+   "Synth",
+   "Arthouse",
+   "Documentary"
+  ],
+  "tag_paths": [
+   "/free-stock-music/ambient/",
+   "/free-stock-music/mood/hopeful/",
+   "/free-stock-music/mood/atmospheric/",
+   "/free-stock-music/instrument/piano/",
+   "/free-stock-music/instrument/synth/",
+   "/free-stock-music/tag/arthouse/",
+   "/free-stock-music/tag/documentary/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/148/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/reflective/"
+ },
+ "music-162": {
+  "id": 162,
+  "kind": "music",
+  "title": "Minimal Techno 01",
+  "author": "Alejandro Magaña (A. M.)",
+  "duration_s": 124,
+  "tags": [
+   "Tech House",
+   "Techno",
+   "Propulsive",
+   "Restless",
+   "Bass",
+   "Drums",
+   "Nightlife",
+   "Industry"
+  ],
+  "tag_paths": [
+   "/free-stock-music/tech-house/",
+   "/free-stock-music/techno/",
+   "/free-stock-music/mood/propulsive/",
+   "/free-stock-music/mood/restless/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/nightlife/",
+   "/free-stock-music/tag/industry/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/162/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/corporate/"
+ },
+ "music-167": {
+  "id": 167,
+  "kind": "music",
+  "title": "Brainiac",
+  "author": "Alejandro Magaña (A. M.)",
+  "duration_s": 106,
+  "tags": [
+   "Electronica",
+   "Electronic",
+   "Mechanical",
+   "Futuristic",
+   "Drums",
+   "Sound Effects",
+   "City"
+  ],
+  "tag_paths": [
+   "/free-stock-music/electronica/",
+   "/free-stock-music/electronic/",
+   "/free-stock-music/mood/mechanical/",
+   "/free-stock-music/mood/futuristic/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/instrument/sound-effects/",
+   "/free-stock-music/tag/city/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/167/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/investigation/"
+ },
+ "music-31": {
+  "id": 31,
+  "kind": "music",
+  "title": "Dreaming Big",
+  "author": "Ahjay Stelino",
+  "duration_s": 110,
+  "tags": [
+   "Film Score",
+   "Uplifting",
+   "Triumphant",
+   "Piano",
+   "Strings",
+   "Family",
+   "Fantasy"
+  ],
+  "tag_paths": [
+   "/free-stock-music/film-score/",
+   "/free-stock-music/mood/uplifting/",
+   "/free-stock-music/mood/triumphant/",
+   "/free-stock-music/instrument/piano/",
+   "/free-stock-music/instrument/strings/",
+   "/free-stock-music/tag/family/",
+   "/free-stock-music/tag/fantasy/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/31/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/motivational/"
+ },
+ "music-32": {
+  "id": 32,
+  "kind": "music",
+  "title": "Driving Ambition",
+  "author": "Ahjay Stelino",
+  "duration_s": 102,
+  "tags": [
+   "Film Score",
+   "Uplifting",
+   "Hopeful",
+   "Brass",
+   "Drums",
+   "Background"
+  ],
+  "tag_paths": [
+   "/free-stock-music/film-score/",
+   "/free-stock-music/mood/uplifting/",
+   "/free-stock-music/mood/hopeful/",
+   "/free-stock-music/instrument/brass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/background/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/32/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/motivational/"
+ },
+ "music-34": {
+  "id": 34,
+  "kind": "music",
+  "title": "Raising Me Higher",
+  "author": "Ahjay Stelino",
+  "duration_s": 98,
+  "tags": [
+   "Corporate Music",
+   "Relaxed",
+   "Lighthearted",
+   "Bass",
+   "Drums",
+   "Intro"
+  ],
+  "tag_paths": [
+   "/free-stock-music/corporate-music/",
+   "/free-stock-music/mood/relaxed/",
+   "/free-stock-music/mood/lighthearted/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/intro/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/34/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/motivational/"
+ },
+ "music-440": {
+  "id": 440,
+  "kind": "music",
+  "title": "Infinity",
+  "author": "Arulo",
+  "duration_s": 103,
+  "tags": [
+   "Corporate Music",
+   "Electronic",
+   "Atmospheric",
+   "Relaxed",
+   "Bass",
+   "Piano",
+   "Relaxation",
+   "Medical"
+  ],
+  "tag_paths": [
+   "/free-stock-music/corporate-music/",
+   "/free-stock-music/electronic/",
+   "/free-stock-music/mood/atmospheric/",
+   "/free-stock-music/mood/relaxed/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/piano/",
+   "/free-stock-music/tag/relaxation/",
+   "/free-stock-music/tag/medical/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/440/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/corporate/"
+ },
+ "music-480": {
+  "id": 480,
+  "kind": "music",
+  "title": "Curiosity",
+  "author": "Diego Nava",
+  "duration_s": 100,
+  "tags": [
+   "Chillout",
+   "Corporate Music",
+   "Relaxed",
+   "Positive",
+   "Bass",
+   "Drums",
+   "Melodic",
+   "Fashion"
+  ],
+  "tag_paths": [
+   "/free-stock-music/chillout/",
+   "/free-stock-music/corporate-music/",
+   "/free-stock-music/mood/relaxed/",
+   "/free-stock-music/mood/positive/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/melodic/",
+   "/free-stock-music/tag/fashion/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/480/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/corporate/"
+ },
+ "music-543": {
+  "id": 543,
+  "kind": "music",
+  "title": "A New Life",
+  "author": "Eugenio Mininni",
+  "duration_s": 99,
+  "tags": [
+   "Film Score",
+   "Orchestral Hybrid",
+   "Hopeful",
+   "Reflective",
+   "Strings",
+   "Synth",
+   "Cinematic",
+   "Documentary"
+  ],
+  "tag_paths": [
+   "/free-stock-music/film-score/",
+   "/free-stock-music/orchestral-hybrid/",
+   "/free-stock-music/mood/hopeful/",
+   "/free-stock-music/mood/reflective/",
+   "/free-stock-music/instrument/strings/",
+   "/free-stock-music/instrument/synth/",
+   "/free-stock-music/tag/cinematic/",
+   "/free-stock-music/tag/documentary/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/543/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/reflective-cinematic/"
+ },
+ "music-546": {
+  "id": 546,
+  "kind": "music",
+  "title": "The Farewell",
+  "author": "Eugenio Mininni",
+  "duration_s": 104,
+  "tags": [
+   "Film Score",
+   "Hopeful",
+   "Reflective",
+   "Bass",
+   "Cello",
+   "Cinematic",
+   "Documentary"
+  ],
+  "tag_paths": [
+   "/free-stock-music/film-score/",
+   "/free-stock-music/mood/hopeful/",
+   "/free-stock-music/mood/reflective/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/cello/",
+   "/free-stock-music/tag/cinematic/",
+   "/free-stock-music/tag/documentary/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/546/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/reflective-cinematic/"
+ },
+ "music-548": {
+  "id": 548,
+  "kind": "music",
+  "title": "A Voice from The Past",
+  "author": "Eugenio Mininni",
+  "duration_s": 224,
+  "tags": [
+   "Electronica",
+   "Disturbing",
+   "Tension",
+   "Bass",
+   "Drums",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-stock-music/electronica/",
+   "/free-stock-music/mood/disturbing/",
+   "/free-stock-music/mood/tension/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/548/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/investigation/"
+ },
+ "music-549": {
+  "id": 549,
+  "kind": "music",
+  "title": "Bang! Johann - Up",
+  "author": "Eugenio Mininni",
+  "duration_s": 166,
+  "tags": [
+   "Synthpop",
+   "Tension",
+   "Bass",
+   "Drums",
+   "Technology",
+   "Industry"
+  ],
+  "tag_paths": [
+   "/free-stock-music/synthpop/",
+   "/free-stock-music/mood/tension/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/technology/",
+   "/free-stock-music/tag/industry/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/549/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/mechanical/"
+ },
+ "music-554": {
+  "id": 554,
+  "kind": "music",
+  "title": "Sonnor",
+  "author": "Eugenio Mininni",
+  "duration_s": 232,
+  "tags": [
+   "Underscore",
+   "Electronica",
+   "Atmospheric",
+   "Futuristic",
+   "Bass",
+   "Drums",
+   "Technology",
+   "Industry"
+  ],
+  "tag_paths": [
+   "/free-stock-music/underscore/",
+   "/free-stock-music/electronica/",
+   "/free-stock-music/mood/atmospheric/",
+   "/free-stock-music/mood/futuristic/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/technology/",
+   "/free-stock-music/tag/industry/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/554/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/science-technology/"
+ },
+ "music-556": {
+  "id": 556,
+  "kind": "music",
+  "title": "Xceed Thru Johann",
+  "author": "Eugenio Mininni",
+  "duration_s": 232,
+  "tags": [
+   "Electronica",
+   "Serious",
+   "Tension",
+   "Bass",
+   "Drums",
+   "Investigation",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-stock-music/electronica/",
+   "/free-stock-music/mood/serious/",
+   "/free-stock-music/mood/tension/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/investigation/",
+   "/free-stock-music/tag/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/556/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/science-technology/"
+ },
+ "music-565": {
+  "id": 565,
+  "kind": "music",
+  "title": "Fallen (Asper)",
+  "author": "Eugenio Mininni",
+  "duration_s": 295,
+  "tags": [
+   "Atmospheres",
+   "Film Score",
+   "Mysterious",
+   "Atmospheric",
+   "Bass",
+   "Drums",
+   "Documentary",
+   "Mystery"
+  ],
+  "tag_paths": [
+   "/free-stock-music/atmospheres/",
+   "/free-stock-music/film-score/",
+   "/free-stock-music/mood/mysterious/",
+   "/free-stock-music/mood/atmospheric/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/documentary/",
+   "/free-stock-music/tag/mystery/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/565/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/tension/"
+ },
+ "music-566": {
+  "id": 566,
+  "kind": "music",
+  "title": "Daniel & Me",
+  "author": "Eugenio Mininni",
+  "duration_s": 190,
+  "tags": [
+   "Atmospheres",
+   "Atmospheric",
+   "Meditative",
+   "Piano",
+   "Synth",
+   "Space",
+   "Documentary"
+  ],
+  "tag_paths": [
+   "/free-stock-music/atmospheres/",
+   "/free-stock-music/mood/atmospheric/",
+   "/free-stock-music/mood/meditative/",
+   "/free-stock-music/instrument/piano/",
+   "/free-stock-music/instrument/synth/",
+   "/free-stock-music/tag/space/",
+   "/free-stock-music/tag/documentary/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/566/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/science/"
+ },
+ "music-572": {
+  "id": 572,
+  "kind": "music",
+  "title": "Punctus XII",
+  "author": "Eugenio Mininni",
+  "duration_s": 289,
+  "tags": [
+   "Electronica",
+   "Restless",
+   "Mechanical",
+   "Bass",
+   "Drums",
+   "Technology",
+   "Science"
+  ],
+  "tag_paths": [
+   "/free-stock-music/electronica/",
+   "/free-stock-music/mood/restless/",
+   "/free-stock-music/mood/mechanical/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/technology/",
+   "/free-stock-music/tag/science/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/572/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/science-technology/"
+ },
+ "music-573": {
+  "id": 573,
+  "kind": "music",
+  "title": "First Kiss",
+  "author": "Eugenio Mininni",
+  "duration_s": 203,
+  "tags": [
+   "Film Score",
+   "Atmospheric",
+   "Sombre",
+   "Strings",
+   "Synth",
+   "Documentary",
+   "Space"
+  ],
+  "tag_paths": [
+   "/free-stock-music/film-score/",
+   "/free-stock-music/mood/atmospheric/",
+   "/free-stock-music/mood/sombre/",
+   "/free-stock-music/instrument/strings/",
+   "/free-stock-music/instrument/synth/",
+   "/free-stock-music/tag/documentary/",
+   "/free-stock-music/tag/space/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/573/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/dark/"
+ },
+ "music-587": {
+  "id": 587,
+  "kind": "music",
+  "title": "Discover",
+  "author": "Eugenio Mininni",
+  "duration_s": 144,
+  "tags": [
+   "Orchestral Pop",
+   "Film Score",
+   "Hopeful",
+   "Piano",
+   "Strings",
+   "Intro",
+   "Wedding"
+  ],
+  "tag_paths": [
+   "/free-stock-music/orchestral-pop/",
+   "/free-stock-music/film-score/",
+   "/free-stock-music/mood/hopeful/",
+   "/free-stock-music/instrument/piano/",
+   "/free-stock-music/instrument/strings/",
+   "/free-stock-music/tag/intro/",
+   "/free-stock-music/tag/wedding/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/587/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/reflective/"
+ },
+ "music-588": {
+  "id": 588,
+  "kind": "music",
+  "title": "Feedback Dreams",
+  "author": "Eugenio Mininni",
+  "duration_s": 149,
+  "tags": [
+   "Ambient",
+   "Atmospheres",
+   "Mysterious",
+   "Atmospheric",
+   "Synth",
+   "Space",
+   "Documentary"
+  ],
+  "tag_paths": [
+   "/free-stock-music/ambient/",
+   "/free-stock-music/atmospheres/",
+   "/free-stock-music/mood/mysterious/",
+   "/free-stock-music/mood/atmospheric/",
+   "/free-stock-music/instrument/synth/",
+   "/free-stock-music/tag/space/",
+   "/free-stock-music/tag/documentary/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/588/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/investigation/"
+ },
+ "music-593": {
+  "id": 593,
+  "kind": "music",
+  "title": "Opalescent",
+  "author": "Eugenio Mininni",
+  "duration_s": 284,
+  "tags": [
+   "Ambient",
+   "Electronica",
+   "Atmospheric",
+   "Meditative",
+   "Bass",
+   "Drums",
+   "Melodic",
+   "Relaxation"
+  ],
+  "tag_paths": [
+   "/free-stock-music/ambient/",
+   "/free-stock-music/electronica/",
+   "/free-stock-music/mood/atmospheric/",
+   "/free-stock-music/mood/meditative/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/melodic/",
+   "/free-stock-music/tag/relaxation/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/593/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/futuristic-technology/"
+ },
+ "music-609": {
+  "id": 609,
+  "kind": "music",
+  "title": "Moon Walk",
+  "author": "Eugenio Mininni",
+  "duration_s": 205,
+  "tags": [
+   "Electronica",
+   "Disturbing",
+   "Serious",
+   "Bass",
+   "Synth",
+   "Cinematic",
+   "Medical"
+  ],
+  "tag_paths": [
+   "/free-stock-music/electronica/",
+   "/free-stock-music/mood/disturbing/",
+   "/free-stock-music/mood/serious/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/synth/",
+   "/free-stock-music/tag/cinematic/",
+   "/free-stock-music/tag/medical/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/609/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/corporate/"
+ },
+ "music-614": {
+  "id": 614,
+  "kind": "music",
+  "title": "Silent Descent",
+  "author": "Eugenio Mininni",
+  "duration_s": 160,
+  "tags": [
+   "Film Score",
+   "Reflective",
+   "Melancholic",
+   "Piano",
+   "Strings",
+   "Cinematic",
+   "Melodic"
+  ],
+  "tag_paths": [
+   "/free-stock-music/film-score/",
+   "/free-stock-music/mood/reflective/",
+   "/free-stock-music/mood/melancholic/",
+   "/free-stock-music/instrument/piano/",
+   "/free-stock-music/instrument/strings/",
+   "/free-stock-music/tag/cinematic/",
+   "/free-stock-music/tag/melodic/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/614/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/reflective-cinematic/"
+ },
+ "music-615": {
+  "id": 615,
+  "kind": "music",
+  "title": "Tapis",
+  "author": "Eugenio Mininni",
+  "duration_s": 163,
+  "tags": [
+   "Film Score",
+   "Mysterious",
+   "Atmospheric",
+   "Synth",
+   "Cinematic",
+   "Instrumental"
+  ],
+  "tag_paths": [
+   "/free-stock-music/film-score/",
+   "/free-stock-music/mood/mysterious/",
+   "/free-stock-music/mood/atmospheric/",
+   "/free-stock-music/instrument/synth/",
+   "/free-stock-music/tag/cinematic/",
+   "/free-stock-music/tag/instrumental/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/615/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/mystery/"
+ },
+ "music-634": {
+  "id": 634,
+  "kind": "music",
+  "title": "Your Breath",
+  "author": "Eugenio Mininni",
+  "duration_s": 236,
+  "tags": [
+   "Corporate Music",
+   "Electronica",
+   "Positive",
+   "Futuristic",
+   "Bass",
+   "Drums",
+   "Technology",
+   "Industry"
+  ],
+  "tag_paths": [
+   "/free-stock-music/corporate-music/",
+   "/free-stock-music/electronica/",
+   "/free-stock-music/mood/positive/",
+   "/free-stock-music/mood/futuristic/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/technology/",
+   "/free-stock-music/tag/industry/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/634/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/corporate/"
+ },
+ "music-680": {
+  "id": 680,
+  "kind": "music",
+  "title": "Epical Drums 05",
+  "author": "Grigoriy Nuzhny",
+  "duration_s": 102,
+  "tags": [
+   "Orchestral Hybrid",
+   "Film Score",
+   "Restless",
+   "Brass",
+   "Drums",
+   "Cinematic",
+   "Motivational"
+  ],
+  "tag_paths": [
+   "/free-stock-music/orchestral-hybrid/",
+   "/free-stock-music/film-score/",
+   "/free-stock-music/mood/restless/",
+   "/free-stock-music/instrument/brass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/cinematic/",
+   "/free-stock-music/tag/motivational/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/680/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/dramatic/"
+ },
+ "music-69": {
+  "id": 69,
+  "kind": "music",
+  "title": "Ramp It Up",
+  "author": "Ahjay Stelino",
+  "duration_s": 102,
+  "tags": [
+   "Rhythmic Underscore",
+   "Corporate Music",
+   "Positive",
+   "Futuristic",
+   "Bass",
+   "Drums",
+   "Technology",
+   "Industry"
+  ],
+  "tag_paths": [
+   "/free-stock-music/rhythmic-underscore/",
+   "/free-stock-music/corporate-music/",
+   "/free-stock-music/mood/positive/",
+   "/free-stock-music/mood/futuristic/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/technology/",
+   "/free-stock-music/tag/industry/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/69/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/futuristic-technology/"
+ },
+ "music-713": {
+  "id": 713,
+  "kind": "music",
+  "title": "Classical 6",
+  "author": "Jonny S.",
+  "duration_s": 110,
+  "tags": [
+   "Film Score",
+   "Hopeful",
+   "Piano",
+   "Relaxation",
+   "Documentary"
+  ],
+  "tag_paths": [
+   "/free-stock-music/film-score/",
+   "/free-stock-music/mood/hopeful/",
+   "/free-stock-music/instrument/piano/",
+   "/free-stock-music/tag/relaxation/",
+   "/free-stock-music/tag/documentary/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/713/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/reflective/"
+ },
+ "music-720": {
+  "id": 720,
+  "kind": "music",
+  "title": "New Bass 01",
+  "author": "Lily J",
+  "duration_s": 96,
+  "tags": [
+   "Underscore",
+   "Positive",
+   "Futuristic",
+   "Bass",
+   "Drums",
+   "Technology",
+   "Industry"
+  ],
+  "tag_paths": [
+   "/free-stock-music/underscore/",
+   "/free-stock-music/mood/positive/",
+   "/free-stock-music/mood/futuristic/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/technology/",
+   "/free-stock-music/tag/industry/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/720/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/corporate/"
+ },
+ "music-727": {
+  "id": 727,
+  "kind": "music",
+  "title": "Pop Track 01",
+  "author": "Lily J",
+  "duration_s": 122,
+  "tags": [
+   "Rhythmic Underscore",
+   "Underscore",
+   "Neutral",
+   "Positive",
+   "Bass",
+   "Drums",
+   "Melodic",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-stock-music/rhythmic-underscore/",
+   "/free-stock-music/underscore/",
+   "/free-stock-music/mood/neutral/",
+   "/free-stock-music/mood/positive/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/melodic/",
+   "/free-stock-music/tag/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/727/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/science-technology/"
+ },
+ "music-729": {
+  "id": 729,
+  "kind": "music",
+  "title": "Pop Track 03",
+  "author": "Lily J",
+  "duration_s": 97,
+  "tags": [
+   "Electronic",
+   "Corporate Music",
+   "Playful",
+   "Positive",
+   "Bass",
+   "Drums",
+   "Melodic",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-stock-music/electronic/",
+   "/free-stock-music/corporate-music/",
+   "/free-stock-music/mood/playful/",
+   "/free-stock-music/mood/positive/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/melodic/",
+   "/free-stock-music/tag/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/729/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/corporate/"
+ },
+ "music-747": {
+  "id": 747,
+  "kind": "music",
+  "title": "Relaxation 03",
+  "author": "Lily J",
+  "duration_s": 105,
+  "tags": [
+   "Corporate Music",
+   "Mysterious",
+   "Serious",
+   "Bass",
+   "Drums",
+   "Relaxation",
+   "Investigation"
+  ],
+  "tag_paths": [
+   "/free-stock-music/corporate-music/",
+   "/free-stock-music/mood/mysterious/",
+   "/free-stock-music/mood/serious/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/relaxation/",
+   "/free-stock-music/tag/investigation/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/747/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/corporate-documentary/"
+ },
+ "music-76": {
+  "id": 76,
+  "kind": "music",
+  "title": "Epic Games",
+  "author": "Ahjay Stelino",
+  "duration_s": 99,
+  "tags": [
+   "Film Score",
+   "Serious",
+   "Bass",
+   "Brass",
+   "Drama",
+   "Catastrophes"
+  ],
+  "tag_paths": [
+   "/free-stock-music/film-score/",
+   "/free-stock-music/mood/serious/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/brass/",
+   "/free-stock-music/tag/drama/",
+   "/free-stock-music/tag/catastrophes/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/76/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/dramatic/"
+ },
+ "music-79": {
+  "id": 79,
+  "kind": "music",
+  "title": "The Journey",
+  "author": "Ahjay Stelino",
+  "duration_s": 108,
+  "tags": [
+   "Film Score",
+   "Reflective",
+   "Serious",
+   "Mallets",
+   "Piano",
+   "Cinematic",
+   "Human Drama"
+  ],
+  "tag_paths": [
+   "/free-stock-music/film-score/",
+   "/free-stock-music/mood/reflective/",
+   "/free-stock-music/mood/serious/",
+   "/free-stock-music/instrument/mallets/",
+   "/free-stock-music/instrument/piano/",
+   "/free-stock-music/tag/cinematic/",
+   "/free-stock-music/tag/human-drama/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/79/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/reflective-cinematic/"
+ },
+ "music-846": {
+  "id": 846,
+  "kind": "music",
+  "title": "I Won't surrender",
+  "author": "Michael Ramir C.",
+  "duration_s": 114,
+  "tags": [
+   "Film Score",
+   "Trailer Music",
+   "Serious",
+   "Brass",
+   "Drums",
+   "Cinematic",
+   "Dramedy"
+  ],
+  "tag_paths": [
+   "/free-stock-music/film-score/",
+   "/free-stock-music/trailer-music/",
+   "/free-stock-music/mood/serious/",
+   "/free-stock-music/instrument/brass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/cinematic/",
+   "/free-stock-music/tag/dramedy/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/846/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/tension/"
+ },
+ "music-90": {
+  "id": 90,
+  "kind": "music",
+  "title": "Snapshots",
+  "author": "Ahjay Stelino",
+  "duration_s": 107,
+  "tags": [
+   "EDM",
+   "Positive",
+   "Futuristic",
+   "Bass",
+   "Drums",
+   "Cinematic",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-stock-music/edm/",
+   "/free-stock-music/mood/positive/",
+   "/free-stock-music/mood/futuristic/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/cinematic/",
+   "/free-stock-music/tag/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/90/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/rhythmic-underscore/"
+ },
+ "music-933": {
+  "id": 933,
+  "kind": "music",
+  "title": "I'm Under The Radar",
+  "author": "Michael Ramir C.",
+  "duration_s": 109,
+  "tags": [
+   "Positive",
+   "Futuristic",
+   "Bass",
+   "Drums",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-stock-music/mood/positive/",
+   "/free-stock-music/mood/futuristic/",
+   "/free-stock-music/instrument/bass/",
+   "/free-stock-music/instrument/drums/",
+   "/free-stock-music/tag/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-stock-music/download/933/?context=item+grid",
+  "source_page": "https://mixkit.co/free-stock-music/discover/rhythmic-underscore/"
+ },
+ "sfx-1053": {
+  "id": 1053,
+  "kind": "sfx",
+  "title": "Ticking counter",
+  "author": "Mixkit",
+  "duration_s": 6,
+  "tags": [
+   "Clock"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/clock/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/1053/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/counter/"
+ },
+ "sfx-1054": {
+  "id": 1054,
+  "kind": "sfx",
+  "title": "Electric ticking counter",
+  "author": "Mixkit",
+  "duration_s": 9,
+  "tags": [
+   "Clock"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/clock/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/1054/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/counter/"
+ },
+ "sfx-1151": {
+  "id": 1151,
+  "kind": "sfx",
+  "title": "Intro news sound",
+  "author": "Mixkit",
+  "duration_s": 3,
+  "tags": [
+   "Intro",
+   "Boom"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/intro/",
+   "/free-sound-effects/boom/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/1151/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/news/"
+ },
+ "sfx-1317": {
+  "id": 1317,
+  "kind": "sfx",
+  "title": "Water bubble",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Water",
+   "Bubbles",
+   "Glass"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/water/",
+   "/free-sound-effects/bubbles/",
+   "/free-sound-effects/glass/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/1317/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/glass/"
+ },
+ "sfx-1427": {
+  "id": 1427,
+  "kind": "sfx",
+  "title": "Mechanical robot moving",
+  "author": "Mixkit",
+  "duration_s": 8,
+  "tags": [
+   "Robot"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/robot/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/1427/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/mechanical/"
+ },
+ "sfx-1432": {
+  "id": 1432,
+  "kind": "sfx",
+  "title": "Camera digital shutter",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Camera"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/camera/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/1432/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/digital/"
+ },
+ "sfx-1455": {
+  "id": 1455,
+  "kind": "sfx",
+  "title": "Static electric crackles",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Static",
+   "Electricity"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/static/",
+   "/free-sound-effects/electricity/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/1455/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/electronic/"
+ },
+ "sfx-1486": {
+  "id": 1486,
+  "kind": "sfx",
+  "title": "Cinematic tunnel reverb woosh",
+  "author": "Mixkit",
+  "duration_s": 6,
+  "tags": [
+   "Swoosh",
+   "Cinematic",
+   "Whoosh",
+   "Transition"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/swoosh/",
+   "/free-sound-effects/cinematic/",
+   "/free-sound-effects/whoosh/",
+   "/free-sound-effects/transition/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/1486/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/swoosh/"
+ },
+ "sfx-1489": {
+  "id": 1489,
+  "kind": "sfx",
+  "title": "Air woosh",
+  "author": "Mixkit",
+  "duration_s": 2,
+  "tags": [
+   "Woosh",
+   "Whoosh"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/woosh/",
+   "/free-sound-effects/whoosh/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/1489/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/whoosh/"
+ },
+ "sfx-1490": {
+  "id": 1490,
+  "kind": "sfx",
+  "title": "Fast whoosh transition",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Woosh",
+   "Whoosh",
+   "Transition"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/woosh/",
+   "/free-sound-effects/whoosh/",
+   "/free-sound-effects/transition/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/1490/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/whoosh/"
+ },
+ "sfx-166": {
+  "id": 166,
+  "kind": "sfx",
+  "title": "Fast small sweep transition",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Sweep",
+   "Swoosh",
+   "Transition"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/sweep/",
+   "/free-sound-effects/swoosh/",
+   "/free-sound-effects/transition/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/166/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/swoosh/"
+ },
+ "sfx-200": {
+  "id": 200,
+  "kind": "sfx",
+  "title": "Industrial metal sliding door",
+  "author": "Mixkit",
+  "duration_s": 2,
+  "tags": [
+   "Metal",
+   "Ship",
+   "Sci-Fi",
+   "Slide"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/metal/",
+   "/free-sound-effects/ship/",
+   "/free-sound-effects/sci-fi/",
+   "/free-sound-effects/slide/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/200/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/industrial/"
+ },
+ "sfx-2132": {
+  "id": 2132,
+  "kind": "sfx",
+  "title": "Low electricity humming",
+  "author": "Mixkit",
+  "duration_s": 19,
+  "tags": [
+   "Hum",
+   "Electricity",
+   "White Noise",
+   "Buzzer"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/hum/",
+   "/free-sound-effects/electricity/",
+   "/free-sound-effects/white-noise/",
+   "/free-sound-effects/buzzer/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2132/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/hum/"
+ },
+ "sfx-2139": {
+  "id": 2139,
+  "kind": "sfx",
+  "title": "Industrial hum loop",
+  "author": "Mixkit",
+  "duration_s": 44,
+  "tags": [
+   "Hum",
+   "White Noise",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/hum/",
+   "/free-sound-effects/white-noise/",
+   "/free-sound-effects/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2139/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/hum/"
+ },
+ "sfx-2299": {
+  "id": 2299,
+  "kind": "sfx",
+  "title": "Short bass hit",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Bass",
+   "Hit",
+   "Drum"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/bass/",
+   "/free-sound-effects/hit/",
+   "/free-sound-effects/drum/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2299/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/hit/"
+ },
+ "sfx-2300": {
+  "id": 2300,
+  "kind": "sfx",
+  "title": "Knocking sub bass",
+  "author": "Mixkit",
+  "duration_s": 3,
+  "tags": [
+   "Bass",
+   "Hit",
+   "Drum"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/bass/",
+   "/free-sound-effects/hit/",
+   "/free-sound-effects/drum/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2300/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/hit/"
+ },
+ "sfx-2303": {
+  "id": 2303,
+  "kind": "sfx",
+  "title": "Futuristic bass hit",
+  "author": "Mixkit",
+  "duration_s": 2,
+  "tags": [
+   "Bass",
+   "Drum",
+   "Hit"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/bass/",
+   "/free-sound-effects/drum/",
+   "/free-sound-effects/hit/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2303/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/hit/"
+ },
+ "sfx-2379": {
+  "id": 2379,
+  "kind": "sfx",
+  "title": "Papers being moved or wrinkling",
+  "author": "Mixkit",
+  "duration_s": 6,
+  "tags": [
+   "Paper",
+   "School",
+   "Office"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/paper/",
+   "/free-sound-effects/school/",
+   "/free-sound-effects/office/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2379/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/office/"
+ },
+ "sfx-2386": {
+  "id": 2386,
+  "kind": "sfx",
+  "title": "Pages of paper moving",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Paper",
+   "School",
+   "Office"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/paper/",
+   "/free-sound-effects/school/",
+   "/free-sound-effects/office/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2386/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/office/"
+ },
+ "sfx-2465": {
+  "id": 2465,
+  "kind": "sfx",
+  "title": "Urban ambient sound",
+  "author": "Mixkit",
+  "duration_s": 65,
+  "tags": [
+   "Morning",
+   "Traffic",
+   "City"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/morning/",
+   "/free-sound-effects/traffic/",
+   "/free-sound-effects/city/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2465/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/city/"
+ },
+ "sfx-2501": {
+  "id": 2501,
+  "kind": "sfx",
+  "title": "Sci Fi computer technology",
+  "author": "Mixkit",
+  "duration_s": 30,
+  "tags": [
+   "Ambience",
+   "Technology",
+   "High Tech"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/ambience/",
+   "/free-sound-effects/technology/",
+   "/free-sound-effects/high-tech/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2501/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/computer/"
+ },
+ "sfx-2504": {
+  "id": 2504,
+  "kind": "sfx",
+  "title": "Industrial machine hum",
+  "author": "Mixkit",
+  "duration_s": 50,
+  "tags": [
+   "Ambience",
+   "Wind",
+   "Technology",
+   "Hum"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/ambience/",
+   "/free-sound-effects/wind/",
+   "/free-sound-effects/technology/",
+   "/free-sound-effects/hum/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2504/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/hum/"
+ },
+ "sfx-2506": {
+  "id": 2506,
+  "kind": "sfx",
+  "title": "Futuristic technology workshop ambience",
+  "author": "Mixkit",
+  "duration_s": 17,
+  "tags": [
+   "Ambience",
+   "Technology",
+   "High Tech",
+   "Robot",
+   "Run"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/ambience/",
+   "/free-sound-effects/technology/",
+   "/free-sound-effects/high-tech/",
+   "/free-sound-effects/robot/",
+   "/free-sound-effects/run/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2506/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/robot/"
+ },
+ "sfx-2507": {
+  "id": 2507,
+  "kind": "sfx",
+  "title": "Futuristic Sci Fi computer ambience",
+  "author": "Mixkit",
+  "duration_s": 23,
+  "tags": [
+   "Ambience",
+   "Technology",
+   "High Tech",
+   "Robot"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/ambience/",
+   "/free-sound-effects/technology/",
+   "/free-sound-effects/high-tech/",
+   "/free-sound-effects/robot/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2507/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/robot/"
+ },
+ "sfx-2530": {
+  "id": 2530,
+  "kind": "sfx",
+  "title": "Futuristic robotic mechanism",
+  "author": "Mixkit",
+  "duration_s": 9,
+  "tags": [
+   "High Tech",
+   "Technology",
+   "Robot"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/high-tech/",
+   "/free-sound-effects/technology/",
+   "/free-sound-effects/robot/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2530/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/robot/"
+ },
+ "sfx-2531": {
+  "id": 2531,
+  "kind": "sfx",
+  "title": "Typing on a laptop keyboard",
+  "author": "Mixkit",
+  "duration_s": 19,
+  "tags": [
+   "Keyboard",
+   "Type",
+   "Office",
+   "Click"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/keyboard/",
+   "/free-sound-effects/type/",
+   "/free-sound-effects/office/",
+   "/free-sound-effects/click/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2531/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/computer/"
+ },
+ "sfx-2568": {
+  "id": 2568,
+  "kind": "sfx",
+  "title": "Cool interface click tone",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Interface",
+   "Click"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/interface/",
+   "/free-sound-effects/click/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2568/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/click/"
+ },
+ "sfx-2574": {
+  "id": 2574,
+  "kind": "sfx",
+  "title": "Software interface start",
+  "author": "Mixkit",
+  "duration_s": 2,
+  "tags": [
+   "Interface",
+   "Notification",
+   "Alerts"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/interface/",
+   "/free-sound-effects/notification/",
+   "/free-sound-effects/alerts/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2574/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/notification/"
+ },
+ "sfx-2577": {
+  "id": 2577,
+  "kind": "sfx",
+  "title": "Interface device click",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Interface",
+   "Click",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/interface/",
+   "/free-sound-effects/click/",
+   "/free-sound-effects/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2577/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/device/"
+ },
+ "sfx-2594": {
+  "id": 2594,
+  "kind": "sfx",
+  "title": "Electric buzz glitch",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Electricity",
+   "Technology",
+   "Glitch"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/electricity/",
+   "/free-sound-effects/technology/",
+   "/free-sound-effects/glitch/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2594/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/electronic/"
+ },
+ "sfx-2602": {
+  "id": 2602,
+  "kind": "sfx",
+  "title": "Electronics power up",
+  "author": "Mixkit",
+  "duration_s": 5,
+  "tags": [
+   "Electricity",
+   "Static",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/electricity/",
+   "/free-sound-effects/static/",
+   "/free-sound-effects/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2602/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/electronic/"
+ },
+ "sfx-2603": {
+  "id": 2603,
+  "kind": "sfx",
+  "title": "Electric welding and sparkles",
+  "author": "Mixkit",
+  "duration_s": 7,
+  "tags": [
+   "Static",
+   "Hum",
+   "Sparkle",
+   "Electricity"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/static/",
+   "/free-sound-effects/hum/",
+   "/free-sound-effects/sparkle/",
+   "/free-sound-effects/electricity/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2603/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/electronic/"
+ },
+ "sfx-2627": {
+  "id": 2627,
+  "kind": "sfx",
+  "title": "Fast swipe zoom",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Zoom",
+   "Woosh"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/zoom/",
+   "/free-sound-effects/woosh/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2627/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/swipe/"
+ },
+ "sfx-2631": {
+  "id": 2631,
+  "kind": "sfx",
+  "title": "Digital sweep effect",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Game",
+   "Woosh",
+   "Sweep"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/game/",
+   "/free-sound-effects/woosh/",
+   "/free-sound-effects/sweep/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2631/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/digital/"
+ },
+ "sfx-2678": {
+  "id": 2678,
+  "kind": "sfx",
+  "title": "Urban city ambience at night",
+  "author": "Mixkit",
+  "duration_s": 126,
+  "tags": [
+   "Tram",
+   "Rain",
+   "City"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/tram/",
+   "/free-sound-effects/rain/",
+   "/free-sound-effects/city/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2678/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/city/"
+ },
+ "sfx-2689": {
+  "id": 2689,
+  "kind": "sfx",
+  "title": "Futuristic machine starting",
+  "author": "Mixkit",
+  "duration_s": 7,
+  "tags": [
+   "Time Machine",
+   "Engine",
+   "Technology"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/time-machine/",
+   "/free-sound-effects/engine/",
+   "/free-sound-effects/technology/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2689/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/machine/"
+ },
+ "sfx-2826": {
+  "id": 2826,
+  "kind": "sfx",
+  "title": "Pouring water in a glass",
+  "author": "Mixkit",
+  "duration_s": 8,
+  "tags": [
+   "Drink",
+   "Water",
+   "Kitchen",
+   "Glass"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/drink/",
+   "/free-sound-effects/water/",
+   "/free-sound-effects/kitchen/",
+   "/free-sound-effects/glass/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2826/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/glass/"
+ },
+ "sfx-2866": {
+  "id": 2866,
+  "kind": "sfx",
+  "title": "Digital quick tone",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Tones",
+   "Bleep",
+   "Alerts",
+   "Notification"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/tones/",
+   "/free-sound-effects/bleep/",
+   "/free-sound-effects/alerts/",
+   "/free-sound-effects/notification/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2866/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/digital/"
+ },
+ "sfx-2930": {
+  "id": 2930,
+  "kind": "sfx",
+  "title": "City traffic background ambience",
+  "author": "Mixkit",
+  "duration_s": 67,
+  "tags": [
+   "City",
+   "Traffic",
+   "Ambience"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/city/",
+   "/free-sound-effects/traffic/",
+   "/free-sound-effects/ambience/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2930/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/city/"
+ },
+ "sfx-2980": {
+  "id": 2980,
+  "kind": "sfx",
+  "title": "Factory metal hard hit",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Hall",
+   "Metal",
+   "Hit",
+   "Crash"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/hall/",
+   "/free-sound-effects/metal/",
+   "/free-sound-effects/hit/",
+   "/free-sound-effects/crash/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2980/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/factory/"
+ },
+ "sfx-2982": {
+  "id": 2982,
+  "kind": "sfx",
+  "title": "Industrial ambience hits",
+  "author": "Mixkit",
+  "duration_s": 3,
+  "tags": [
+   "Hall",
+   "Metal",
+   "Hit"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/hall/",
+   "/free-sound-effects/metal/",
+   "/free-sound-effects/hit/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/2982/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/industrial/"
+ },
+ "sfx-3005": {
+  "id": 3005,
+  "kind": "sfx",
+  "title": "Explainer video pops whoosh light pop",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Pop",
+   "Thud",
+   "Whoosh"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/pop/",
+   "/free-sound-effects/thud/",
+   "/free-sound-effects/whoosh/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/3005/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/pop/"
+ },
+ "sfx-3089": {
+  "id": 3089,
+  "kind": "sfx",
+  "title": "Television news report transition",
+  "author": "Mixkit",
+  "duration_s": 7,
+  "tags": [
+   "TV",
+   "Transition"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/tv/",
+   "/free-sound-effects/transition/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/3089/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/transition/"
+ },
+ "sfx-3117": {
+  "id": 3117,
+  "kind": "sfx",
+  "title": "Mechanical technology movements",
+  "author": "Mixkit",
+  "duration_s": 2,
+  "tags": [
+   "Technology",
+   "Metal",
+   "Robot"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/technology/",
+   "/free-sound-effects/metal/",
+   "/free-sound-effects/robot/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/3117/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/mechanical/"
+ },
+ "sfx-3120": {
+  "id": 3120,
+  "kind": "sfx",
+  "title": "Technology transition slide",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Technology",
+   "Slide",
+   "Transition"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/technology/",
+   "/free-sound-effects/slide/",
+   "/free-sound-effects/transition/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/3120/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/transition/"
+ },
+ "sfx-3121": {
+  "id": 3121,
+  "kind": "sfx",
+  "title": "Technology alert transition",
+  "author": "Mixkit",
+  "duration_s": 5,
+  "tags": [
+   "Technology",
+   "High Tech",
+   "Transition"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/technology/",
+   "/free-sound-effects/high-tech/",
+   "/free-sound-effects/transition/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/3121/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/transition/"
+ },
+ "sfx-3122": {
+  "id": 3122,
+  "kind": "sfx",
+  "title": "Technology computer calculations",
+  "author": "Mixkit",
+  "duration_s": 4,
+  "tags": [
+   "Technology",
+   "High Tech",
+   "Robot"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/technology/",
+   "/free-sound-effects/high-tech/",
+   "/free-sound-effects/robot/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/3122/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/robot/"
+ },
+ "sfx-3124": {
+  "id": 3124,
+  "kind": "sfx",
+  "title": "Modern technology select",
+  "author": "Mixkit",
+  "duration_s": 1,
+  "tags": [
+   "Technology",
+   "Click"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/technology/",
+   "/free-sound-effects/click/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/3124/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/click/"
+ },
+ "sfx-3142": {
+  "id": 3142,
+  "kind": "sfx",
+  "title": "Robotic servo buzz alert",
+  "author": "Mixkit",
+  "duration_s": 4,
+  "tags": [
+   "Misc",
+   "Robot",
+   "Alerts"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/misc/",
+   "/free-sound-effects/robot/",
+   "/free-sound-effects/alerts/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/3142/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/servo/"
+ },
+ "sfx-3152": {
+  "id": 3152,
+  "kind": "sfx",
+  "title": "Shuffling gear mech item",
+  "author": "Mixkit",
+  "duration_s": 2,
+  "tags": [
+   "Misc",
+   "Robot",
+   "Technology",
+   "Sci-Fi"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/misc/",
+   "/free-sound-effects/robot/",
+   "/free-sound-effects/technology/",
+   "/free-sound-effects/sci-fi/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/3152/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/robot/"
+ },
+ "sfx-3178": {
+  "id": 3178,
+  "kind": "sfx",
+  "title": "Industrial machine engine hum loop",
+  "author": "Mixkit",
+  "duration_s": 7,
+  "tags": [
+   "Misc",
+   "Asteroid",
+   "Hum"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/misc/",
+   "/free-sound-effects/asteroid/",
+   "/free-sound-effects/hum/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/3178/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/hum/"
+ },
+ "sfx-3180": {
+  "id": 3180,
+  "kind": "sfx",
+  "title": "Machine activation short",
+  "author": "Mixkit",
+  "duration_s": 2,
+  "tags": [
+   "Misc",
+   "Sci-Fi",
+   "High Tech",
+   "Electricity",
+   "Robot"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/misc/",
+   "/free-sound-effects/sci-fi/",
+   "/free-sound-effects/high-tech/",
+   "/free-sound-effects/electricity/",
+   "/free-sound-effects/robot/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/3180/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/robot/"
+ },
+ "sfx-3184": {
+  "id": 3184,
+  "kind": "sfx",
+  "title": "Sci Fi power",
+  "author": "Mixkit",
+  "duration_s": 2,
+  "tags": [
+   "Misc",
+   "Sci-Fi",
+   "Technology",
+   "High Tech"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/misc/",
+   "/free-sound-effects/sci-fi/",
+   "/free-sound-effects/technology/",
+   "/free-sound-effects/high-tech/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/3184/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/power-up/"
+ },
+ "sfx-361": {
+  "id": 361,
+  "kind": "sfx",
+  "title": "City downtown crowd ambience",
+  "author": "Mixkit",
+  "duration_s": 120,
+  "tags": [
+   "Ambience",
+   "Crowd",
+   "Public Places"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/ambience/",
+   "/free-sound-effects/crowd/",
+   "/free-sound-effects/public-places/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/361/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/crowd/"
+ },
+ "sfx-447": {
+  "id": 447,
+  "kind": "sfx",
+  "title": "Office ambience",
+  "author": "Mixkit",
+  "duration_s": 42,
+  "tags": [
+   "Ambience",
+   "Office",
+   "Keyboard",
+   "Phone Ring"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/ambience/",
+   "/free-sound-effects/office/",
+   "/free-sound-effects/keyboard/",
+   "/free-sound-effects/phone-ring/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/447/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/office/"
+ },
+ "sfx-498": {
+  "id": 498,
+  "kind": "sfx",
+  "title": "Deep heartbeat impact",
+  "author": "Mixkit",
+  "duration_s": 3,
+  "tags": [
+   "Impact",
+   "Hit",
+   "Cinematic"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/impact/",
+   "/free-sound-effects/hit/",
+   "/free-sound-effects/cinematic/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/498/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/impact/"
+ },
+ "sfx-788": {
+  "id": 788,
+  "kind": "sfx",
+  "title": "Big cinematic impact",
+  "author": "Mixkit",
+  "duration_s": 7,
+  "tags": [
+   "Cinematic",
+   "Impact",
+   "Hit",
+   "Wind"
+  ],
+  "tag_paths": [
+   "/free-sound-effects/cinematic/",
+   "/free-sound-effects/impact/",
+   "/free-sound-effects/hit/",
+   "/free-sound-effects/wind/"
+  ],
+  "download_modal": "https://mixkit.co/free-sound-effects/download/788/?context=item+grid",
+  "source_page": "https://mixkit.co/free-sound-effects/discover/impact/"
+ }
+}
