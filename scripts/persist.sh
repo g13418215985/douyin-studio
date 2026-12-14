@@ -19,21 +19,18 @@ git bundle create -q "$STUDIO_STORE/_repo/douyin-studio.bundle.tmp" --all
 mv -f "$STUDIO_STORE/_repo/douyin-studio.bundle.tmp" "$STUDIO_STORE/_repo/douyin-studio.bundle"
 log "已保存 bundle：$STUDIO_STORE/_repo/douyin-studio.bundle"
 
-MAN="$STUDIO_STORE/_repo/manifest.sha256"; touch "$MAN"
-NEW=$(mktemp); conflicts=()
+# 项目文件夹中的版本若等于本仓库历史上任何一个版本，说明未被其他线程改过，可以覆盖；否则保留对方并列为冲突。
+KNOWN=$(mktemp); git rev-list --objects --all | cut -d' ' -f1 | sort -u > "$KNOWN"
+conflicts=()
 while IFS= read -r f; do
-  dst="$STUDIO_STORE/$f"; src_sum=$(sha256sum "$f" | cut -d' ' -f1)
-  last=$(awk -v f="$f" '{h=$1; $1=""; sub(/^ +/,""); if ($0==f) print h}' "$MAN" | head -1)
+  dst="$STUDIO_STORE/$f"
   if [ -f "$dst" ]; then
-    dst_sum=$(sha256sum "$dst" | cut -d' ' -f1)
-    if [ "$dst_sum" != "$src_sum" ] && [ "$dst_sum" != "$last" ]; then
-      # 项目文件夹里的版本既不是本仓库版本，也不是上次同步的版本：其他线程改过，保留对方
-      conflicts+=("$f"); [ -n "$last" ] && echo "$last  $f" >> "$NEW"; continue
-    fi
+    cmp -s "$f" "$dst" && continue
+    if ! grep -qx "$(git hash-object "$dst")" "$KNOWN"; then conflicts+=("$f"); continue; fi
   fi
-  mkdir -p "$(dirname "$dst")"; [ "${dst_sum:-}" = "$src_sum" ] || cp "$f" "$dst"; echo "$src_sum  $f" >> "$NEW"; dst_sum=
+  mkdir -p "$(dirname "$dst")"; cp "$f" "$dst"
 done < <(git ls-files)
-mv -f "$NEW" "$MAN"
+rm -f "$KNOWN" "$STUDIO_STORE/_repo/manifest.sha256"
 if [ ${#conflicts[@]} -gt 0 ]; then
   log "以下文件在项目文件夹中被其他线程修改过，未覆盖，请先合并到仓库："; printf '  %s\n' "${conflicts[@]}"
 fi
